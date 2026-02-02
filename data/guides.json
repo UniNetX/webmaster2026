@@ -1,0 +1,262 @@
+[
+  {
+    "id": "guide-001",
+    "slug": "how-to-find-food-assistance",
+    "title": "How to Find Food Assistance in Charlotte",
+    "summary": "Step-by-step guide to getting emergency food, pantry locations, and ongoing support.",
+    "category": "Food Assistance",
+    "steps": [
+      {
+        "title": "Call 211 or search this directory",
+        "body": "211 can connect you to food pantries and programs by phone 24/7. You can also use our directory to search for \"Food Assistance\" or \"Food Pantry\" and filter by location."
+      },
+      {
+        "title": "Check eligibility and hours",
+        "body": "Most emergency food programs do not require income verification. Some pantries are walk-in; others may ask for a referral. Check each resource's hours and address before you go."
+      },
+      {
+        "title": "Bring ID and bags",
+        "body": "Bring a photo ID and bags or boxes to carry groceries. Some pantries serve only certain zip codes or require proof of residence—check the resource page for details."
+      },
+      {
+        "title": "Ask about other help",
+        "body": "Many food pantries can refer you to SNAP (food stamps), Meals on Wheels, or other programs. Don't hesitate to ask."
+      }
+    ],
+    "resources": ["res-001", "res-005", "res-031", "res-029"]
+  },
+  {
+    "id": "guide-002",
+    "slug": "applying-for-rental-assistance",
+    "title": "Applying for Rental and Utility Assistance",
+    "summary": "What you need to know before applying for emergency rental or utility help in Mecklenburg County.",
+    "category": "Housing & Shelter",
+    "steps": [
+      {
+        "title": "Gather your documents",
+        "body": "You'll typically need: photo ID, lease or proof of residency, proof of income, past-due rent or utility notice, and sometimes a hardship letter. Check the specific program's website or call ahead."
+      },
+      {
+        "title": "Contact Crisis Assistance Ministry or 211",
+        "body": "Crisis Assistance Ministry is the primary agency for emergency assistance in Mecklenburg County. You can also call 211 to be referred to the right program. Apply as soon as possible—funds can run out."
+      },
+      {
+        "title": "Complete the application",
+        "body": "Many programs have online applications. If you need help, ask about in-person or phone assistance. Be honest about your income and situation—eligibility is based on guidelines, not judgment."
+      },
+      {
+        "title": "Follow up and keep records",
+        "body": "Save copies of everything you submit. If approved, payments often go directly to the landlord or utility company. Ask how long the process takes and when you'll hear back."
+      }
+    ],
+    "resources": ["res-002", "res-019", "res-029"]
+  },
+  {
+    "id": "guide-003",
+    "slug": "finding-free-health-screenings",
+    "title": "Finding Free or Low-Cost Health Screenings",
+    "summary": "Where to get blood pressure, glucose, and other basic health screenings in Charlotte.",
+    "category": "Health & Wellness",
+    "steps": [
+      {
+        "title": "Check community health events",
+        "body": "Care Ring, MedAssist, and other organizations often host free screening days. Check our Events page and each organization's website for upcoming dates."
+      },
+      {
+        "title": "Visit a federally qualified health center",
+        "body": "FQHCs provide care on a sliding fee scale based on income. They offer primary care, screenings, and often dental and mental health. Search our directory for \"Health & Wellness\" or \"Primary Care.\""
+      },
+      {
+        "title": "Ask about prescription help",
+        "body": "If you need medications, MedAssist and similar programs provide free prescriptions to qualifying residents. Bring proof of income and residency when you apply."
+      },
+      {
+        "title": "Use 211 for referrals",
+        "body": "Not sure where to start? Call 211 and describe what you need. They can refer you to free or low-cost clinics and programs in your area."
+      }
+    ],
+    "resources": ["res-004", "res-013", "res-029"]
+  },
+  {
+    "id": "guide-004",
+    "slug": "getting-legal-help",
+    "title": "Getting Free Legal Help in Charlotte",
+    "summary": "How to access free civil legal services for housing, family law, and public benefits.",
+    "category": "Legal Services",
+    "steps": [
+      {
+        "title": "Confirm your issue is civil (not criminal)",
+        "body": "Legal Aid and Charlotte Center for Legal Advocacy handle civil matters only: evictions, domestic violence protective orders, benefits appeals, consumer issues, immigration. They do not handle criminal cases."
+      },
+      {
+        "title": "Check income eligibility",
+        "body": "Most free legal services have income limits (often 125% of federal poverty guidelines). You may need to provide pay stubs, tax returns, or benefits letters. Each program's website lists current guidelines."
+      },
+      {
+        "title": "Apply early",
+        "body": "Legal aid offices are often overwhelmed. Apply as soon as you know you need help. If you're facing eviction, bring any court papers and your lease."
+      },
+      {
+        "title": "Bring all relevant documents",
+        "body": "Lease, notices, court papers, IDs, proof of income—bring everything that relates to your case. It speeds up the process and helps the attorney advise you."
+      }
+    ],
+    "resources": ["res-009", "res-023"]
+  },
+  {
+    "id": "guide-005",
+    "slug": "mental-health-support",
+    "title": "Finding Mental Health Support in Charlotte",
+    "summary": "Where to turn for support groups, crisis help, and referrals to treatment.",
+    "category": "Mental Health",
+    "steps": [
+      {
+        "title": "If you're in crisis, call or text 988",
+        "body": "The 988 Suicide & Crisis Lifeline is free, 24/7, and confidential. You can call or text. They provide support and can connect you to local resources."
+      },
+      {
+        "title": "Find a support group",
+        "body": "NAMI Charlotte and Mental Health America offer free support groups for individuals and families. No referral needed. Check our directory for \"Mental Health\" and \"Support Groups.\""
+      },
+      {
+        "title": "Get a referral for treatment",
+        "body": "If you need therapy or psychiatric care, start with your primary care doctor or call 211. Many providers offer sliding scale fees. NAMI and MHA can also suggest local clinicians."
+      },
+      {
+        "title": "Know your options",
+        "body": "Services range from peer support and education (free) to outpatient therapy and residential treatment (often insurance or sliding scale). Our directory lists both referral organizations and treatment providers."
+      }
+    ],
+    "resources": ["res-028", "res-014", "res-010", "res-029"]
+  },
+  {
+    "id": "guide-006",
+    "slug": "finding-youth-programs-and-after-school",
+    "title": "Finding Youth Programs and After-School Care in Charlotte",
+    "summary": "Where to find after-school programs, summer camp, and mentoring for kids.",
+    "category": "Youth Programs",
+    "steps": [
+      {
+        "title": "Search by category and location",
+        "body": "Use our directory and filter by \"Youth Programs\" or \"Education & Youth.\" You can also search for \"after-school,\" \"summer camp,\" or \"mentoring\" to find programs near you."
+      },
+      {
+        "title": "Check eligibility and cost",
+        "body": "Many programs offer scholarships or sliding scale fees. YMCA, Boys & Girls Clubs, and Project LIFT often have financial assistance. Call or visit the program's website to ask about eligibility."
+      },
+      {
+        "title": "Register early",
+        "body": "Popular programs fill up. Register as soon as you know your child needs care. Some programs require proof of residence or school enrollment."
+      },
+      {
+        "title": "Ask about transportation",
+        "body": "Some after-school programs provide bus service from school. Ask when you register. CATS offers reduced fares for students."
+      }
+    ],
+    "resources": ["res-020", "res-026", "res-034", "res-045"]
+  },
+  {
+    "id": "guide-007",
+    "slug": "getting-emergency-shelter",
+    "title": "Getting Emergency Shelter in Charlotte",
+    "summary": "What to do when you need a place to stay tonight.",
+    "category": "Housing & Shelter",
+    "steps": [
+      {
+        "title": "Call 211 or the crisis line",
+        "body": "211 can refer you to emergency shelter and tell you about availability. If you're in immediate danger (domestic violence), call Safe Alliance's 24/7 crisis line. For mental health crisis, call or text 988."
+      },
+      {
+        "title": "Know the options by population",
+        "body": "Salvation Army Center of Hope serves women and children. Men's shelters and family shelters have different intake processes. Urban Ministry Center offers day shelter; Room in the Inn coordinates overnight shelter in winter."
+      },
+      {
+        "title": "Bring ID and any documents",
+        "body": "Shelters often require ID. If you have children, bring birth certificates and school records if possible. Don't leave important documents behind."
+      },
+      {
+        "title": "Ask about next steps",
+        "body": "Shelter staff can connect you to rapid rehousing, case management, and benefits. Ask about wait lists for longer-term housing."
+      }
+    ],
+    "resources": ["res-002", "res-015", "res-042", "res-029"]
+  },
+  {
+    "id": "guide-008",
+    "slug": "applying-for-snap-and-public-benefits",
+    "title": "Applying for SNAP and Other Public Benefits",
+    "summary": "How to apply for food stamps (SNAP), Medicaid, and child care assistance in Mecklenburg County.",
+    "category": "Family Services",
+    "steps": [
+      {
+        "title": "Gather your documents",
+        "body": "You'll need ID, proof of income (pay stubs, benefits letters), proof of residence, and for SNAP/Medicaid—bank statements and household composition. DSS and 211 can give you a full list."
+      },
+      {
+        "title": "Apply online or in person",
+        "body": "Mecklenburg DSS accepts applications online at ePASS or in person at their office. You can also call 211 to get help with the process. Apply as soon as you're eligible—benefits can take time to start."
+      },
+      {
+        "title": "Complete the interview",
+        "body": "DSS will schedule an interview (phone or in person). Be honest about your income and situation. Missing the interview can delay or deny benefits."
+      },
+      {
+        "title": "Appeal if denied",
+        "body": "If you're denied, you have the right to appeal. Legal Aid and Charlotte Center for Legal Advocacy can help with appeals. Act quickly—there are deadlines."
+      }
+    ],
+    "resources": ["res-019", "res-029", "res-009", "res-023"]
+  },
+  {
+    "id": "guide-009",
+    "slug": "finding-domestic-violence-and-crisis-support",
+    "title": "Finding Domestic Violence and Crisis Support",
+    "summary": "Where to turn for immediate help with domestic violence, sexual assault, or crisis.",
+    "category": "Crisis Support",
+    "steps": [
+      {
+        "title": "If you're in danger, call 911 or Safe Alliance",
+        "body": "Safe Alliance has a 24/7 crisis line for domestic violence and sexual assault. They can help with safety planning, shelter, and legal advocacy. All services are confidential and free."
+      },
+      {
+        "title": "Get to a safe place",
+        "body": "Safe Alliance can arrange emergency shelter. Don't leave important documents or medications behind if you can safely take them. If you have children, take them with you."
+      },
+      {
+        "title": "Know your legal options",
+        "body": "You can file for a domestic violence protective order (DVPO). Legal Aid and Safe Alliance can help. Bring any evidence of abuse (photos, messages, medical records) if you have it."
+      },
+      {
+        "title": "Connect to ongoing support",
+        "body": "Safe Alliance offers counseling, support groups, and legal advocacy. 211 can refer you to other crisis and mental health resources. You're not alone."
+      }
+    ],
+    "resources": ["res-018", "res-028", "res-029", "res-009"]
+  },
+  {
+    "id": "guide-010",
+    "slug": "finding-senior-services-and-meals",
+    "title": "Finding Senior Services and Meals in Charlotte",
+    "summary": "Where to find meals, transportation, and support for older adults.",
+    "category": "Senior Services",
+    "steps": [
+      {
+        "title": "Call 211 or Council on Aging",
+        "body": "211 can refer you to senior programs. Council on Aging provides information and referral for Mecklenburg County seniors. They can tell you about senior centers, meals, and benefits."
+      },
+      {
+        "title": "Find meals",
+        "body": "Meals on Wheels delivers to homebound seniors. Many senior centers offer congregate meals. Search our directory for \"Senior Services\" and \"Meals.\""
+      },
+      {
+        "title": "Check transportation options",
+        "body": "CATS offers reduced fares for seniors. Some programs provide free or low-cost rides to medical appointments. Council on Aging can refer you to transportation services."
+      },
+      {
+        "title": "Ask about benefits and care",
+        "body": "DSS determines Medicaid and long-term care eligibility. Council on Aging can help you navigate benefits. Our directory lists senior centers and aging services."
+      }
+    ],
+    "resources": ["res-025", "res-033", "res-019", "res-029"]
+  }
+]

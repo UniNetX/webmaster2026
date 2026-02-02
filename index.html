@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Charlotte Connect - Your Guide to the Queen City's Resources. Find 80+ community resources for health, housing, food, education, and more.">
+  <title>Charlotte Connect | Your Guide to the Queen City's Resources</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main page-home">
+    <section class="hero hero-cream hero-with-img" aria-labelledby="hero-title">
+      <div class="hero-bg-img" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="container">
+          <h1 id="hero-title" class="hero-title">
+            Find Support in <span class="gradient-text">Charlotte</span>
+          </h1>
+          <p class="hero-subtitle">Your comprehensive guide to 80+ community resources. Health, housing, food, education, and more—all in one place.</p>
+          <p class="hero-ctas">
+            <a href="directory.html" class="btn btn-primary hero-cta-btn">Browse Directory</a>
+            <a href="get-help.html" class="btn btn-secondary hero-cta-btn">Get Help Now</a>
+            <a href="submit.html" class="btn btn-ghost hero-cta-btn hero-cta-ghost">Submit a Resource</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 id="stats-title" class="section-title">Charlotte by the Numbers</h2>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-target="81">0</div>
+            <div class="stat-label">Community Resources</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="12">0</div>
+            <div class="stat-label">Service Categories</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="950000">0</div>
+            <div class="stat-label">Residents Served</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Free Access</div>
+          </div>
+        </div>
+        <p style="margin-top: var(--space-4); font-size: var(--text-sm); color: var(--gray-500);">Verified data · Updated January 2026</p>
+      </div>
+    </section>
+
+    <section class="how-it-works-section" aria-labelledby="how-heading">
+      <div class="container">
+        <h2 id="how-heading" class="section-title">How It Works</h2>
+        <p class="section-subtitle">Getting help or contributing has never been easier</p>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3 class="step-title">Find resources</h3>
+            <p class="step-body">Search our directory by keyword or category. Filter by location, accessibility, and more.</p>
+            <a href="directory.html" class="btn btn-ghost step-cta-btn">Browse Directory</a>
+          </div>
+          <div class="step-card">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3 class="step-title">Get connected</h3>
+            <p class="step-body">Call, visit, or visit an organization's website. Many offer same-day or walk-in help.</p>
+            <a href="get-help.html" class="btn btn-ghost step-cta-btn">Get Help Now</a>
+          </div>
+          <div class="step-card">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3 class="step-title">Contribute</h3>
+            <p class="step-body">Know a resource we should add? Submit it so others can find it too.</p>
+            <a href="submit.html" class="btn btn-ghost step-cta-btn">Submit a Resource</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-events-section" id="home-events-section" aria-labelledby="events-heading">
+      <div class="container">
+        <h2 id="events-heading" class="section-title">Upcoming Events</h2>
+        <p class="section-subtitle">Community workshops, support groups, and resource fairs</p>
+        <div id="home-events-list" class="home-events-list"></div>
+        <p><a href="events.html" class="btn btn-secondary">View All Events</a></p>
+      </div>
+    </section>
+
+    <section class="featured-section" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 id="featured-title" class="section-title">Community Spotlights</h2>
+        <p class="section-subtitle">Organizations making a lasting impact in Charlotte</p>
+        <div class="spotlights-home-grid">
+          <a href="spotlight/second-harvest.html" class="spotlight-home-card">
+            <span class="spotlight-home-label">Featured</span>
+            <h3 class="spotlight-home-title">Second Harvest Food Bank</h3>
+            <p class="spotlight-home-desc">Serving 950,000 people across 24 counties. Emergency food, BackPack program, Mobile Pantries.</p>
+            <span class="btn btn-primary">Read spotlight →</span>
+          </a>
+          <a href="spotlight/crisis-assistance.html" class="spotlight-home-card">
+            <span class="spotlight-home-label">Spotlight</span>
+            <h3 class="spotlight-home-title">Crisis Assistance Ministry</h3>
+            <p class="spotlight-home-desc">Prevents homelessness for 15,000+ families annually through rental and utility assistance.</p>
+            <span class="btn btn-secondary">Read spotlight →</span>
+          </a>
+          <a href="spotlight/classroom-central.html" class="spotlight-home-card">
+            <span class="spotlight-home-label">Spotlight</span>
+            <h3 class="spotlight-home-title">Classroom Central</h3>
+            <p class="spotlight-home-desc">$15M+ in school supplies to 84,000+ students. Free teacher supply stores and backpacks.</p>
+            <span class="btn btn-secondary">Read spotlight →</span>
+          </a>
+          <a href="spotlight/roof-above.html" class="spotlight-home-card">
+            <span class="spotlight-home-label">Spotlight</span>
+            <h3 class="spotlight-home-title">Roof Above</h3>
+            <p class="spotlight-home-desc">Charlotte's lead organization for homelessness services. Shelter, outreach, and housing navigation.</p>
+            <span class="btn btn-secondary">Read spotlight →</span>
+          </a>
+        </div>
+        <p style="margin-top: var(--space-6);"><a href="spotlight/index.html" class="btn btn-ghost">View all spotlights</a></p>
+      </div>
+    </section>
+
+    <section class="categories-section" aria-labelledby="categories-title">
+      <div class="container">
+        <h2 id="categories-title" class="section-title">Explore by Category</h2>
+        <div class="category-diagram" id="category-grid">
+          <div class="category-hub" aria-hidden="true">
+            <span class="category-hub-value">81</span>
+            <span class="category-hub-label">resources</span>
+          </div>
+          <a href="directory.html?category=Food%20Assistance" class="category-node category-node-tl" data-category="Food Assistance" data-count="38">
+            <span class="category-node-name">Food</span>
+            <span class="category-node-count">38</span>
+          </a>
+          <a href="directory.html?category=Housing%20%26%20Shelter" class="category-node category-node-tr" data-category="Housing & Shelter" data-count="28">
+            <span class="category-node-name">Housing</span>
+            <span class="category-node-count">28</span>
+          </a>
+          <a href="directory.html?category=Health%20%26%20Wellness" class="category-node category-node-ml" data-category="Health & Wellness" data-count="45">
+            <span class="category-node-name">Health</span>
+            <span class="category-node-count">45</span>
+          </a>
+          <a href="directory.html?category=Education%20%26%20Youth" class="category-node category-node-mr" data-category="Education & Youth" data-count="52">
+            <span class="category-node-name">Education</span>
+            <span class="category-node-count">52</span>
+          </a>
+          <a href="directory.html?category=Employment%20%26%20Training" class="category-node category-node-bl" data-category="Employment & Training" data-count="24">
+            <span class="category-node-name">Employment</span>
+            <span class="category-node-count">24</span>
+          </a>
+          <a href="directory.html?category=Mental%20Health" class="category-node category-node-br" data-category="Mental Health" data-count="32">
+            <span class="category-node-name">Mental Health</span>
+            <span class="category-node-count">32</span>
+          </a>
+          <a href="directory.html?category=Legal%20Services" class="category-node category-node-ring" data-category="Legal Services" data-count="15">
+            <span class="category-node-name">Legal</span>
+            <span class="category-node-count">15</span>
+          </a>
+          <a href="directory.html?category=Crisis%20Support" class="category-node category-node-ring" data-category="Crisis Support" data-count="18">
+            <span class="category-node-name">Crisis</span>
+            <span class="category-node-count">18</span>
+          </a>
+          <a href="directory.html?category=Senior%20Services" class="category-node category-node-ring" data-category="Senior Services" data-count="22">
+            <span class="category-node-name">Senior</span>
+            <span class="category-node-count">22</span>
+          </a>
+          <a href="directory.html?category=Youth%20Programs" class="category-node category-node-ring" data-category="Youth Programs" data-count="41">
+            <span class="category-node-name">Youth</span>
+            <span class="category-node-count">41</span>
+          </a>
+          <a href="directory.html?category=Family%20Services" class="category-node category-node-ring" data-category="Family Services" data-count="35">
+            <span class="category-node-name">Family</span>
+            <span class="category-node-count">35</span>
+          </a>
+          <a href="directory.html?category=Community%20Development" class="category-node category-node-ring" data-category="Community Development" data-count="20">
+            <span class="category-node-name">Community</span>
+            <span class="category-node-count">20</span>
+          </a>
+        </div>
+        <p class="category-cta"><a href="directory.html" class="btn btn-primary">Browse full directory</a></p>
+      </div>
+    </section>
+
+    <section class="home-testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <h2 id="testimonials-heading" class="section-title">What People Say</h2>
+        <p class="section-subtitle">Don't just take our word for it—hear from the community</p>
+      </div>
+      <div class="testimonials-marquee-wrapper">
+        <div class="testimonials-marquee-track">
+          <div id="home-testimonials" class="testimonials-marquee-group">
+            <!-- Populated by JS -->
+          </div>
+          <div id="home-testimonials-copy" class="testimonials-marquee-group" aria-hidden="true">
+            <!-- Duplicate by JS for seamless loop -->
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <p><a href="testimonials.html" class="btn btn-ghost">Read more testimonials</a></p>
+      </div>
+    </section>
+
+    <section class="home-gallery-section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <h2 id="gallery-heading" class="section-title">Community in Action</h2>
+        <p class="section-subtitle">Charlotte organizations and neighbors making a difference</p>
+        <div class="home-gallery-grid">
+          <div class="home-gallery-item" style="background-image: url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&q=80');"></div>
+          <div class="home-gallery-item" style="background-image: url('https://images.unsplash.com/photo-1608686207856-001b95cf60ca?w=400&q=80');"></div>
+          <div class="home-gallery-item" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80');"></div>
+          <div class="home-gallery-item" style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80');"></div>
+          <div class="home-gallery-item" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&q=80');"></div>
+          <div class="home-gallery-item" style="background-image: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&q=80');"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-ways-to-help-section" aria-labelledby="ways-heading">
+      <div class="container">
+        <h2 id="ways-heading" class="section-title">Ways to Help</h2>
+        <p class="section-subtitle">Give back to the Queen City community—choose your path</p>
+        <div class="ways-timeline" role="list">
+          <a href="volunteer.html" class="ways-timeline-step" role="listitem">
+            <span class="ways-timeline-node" aria-hidden="true">1</span>
+            <div class="ways-timeline-content">
+              <h3 class="ways-timeline-title">Volunteer</h3>
+              <p class="ways-timeline-desc">Find volunteer opportunities with food banks, shelters, youth programs, and more.</p>
+              <span class="ways-timeline-cta">Find opportunities →</span>
+            </div>
+          </a>
+          <a href="submit.html" class="ways-timeline-step" role="listitem">
+            <span class="ways-timeline-node" aria-hidden="true">2</span>
+            <div class="ways-timeline-content">
+              <h3 class="ways-timeline-title">Submit a Resource</h3>
+              <p class="ways-timeline-desc">Know an organization we're missing? Help others find it by adding it to our directory.</p>
+              <span class="ways-timeline-cta">Submit now →</span>
+            </div>
+          </a>
+          <a href="spotlight/index.html" class="ways-timeline-step" role="listitem">
+            <span class="ways-timeline-node" aria-hidden="true">3</span>
+            <div class="ways-timeline-content">
+              <h3 class="ways-timeline-title">Learn & Share</h3>
+              <p class="ways-timeline-desc">Read our spotlights and share Charlotte Connect with neighbors who need help.</p>
+              <span class="ways-timeline-cta">Explore spotlights →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="recommendations-section requires-auth" id="recommendations-section" aria-labelledby="recs-title" hidden>
+      <div class="container">
+        <h2 id="recs-title" class="section-title">Recommended for you</h2>
+        <div class="recommendations-flow">
+          <div class="recommendations-center">
+            <div class="recommendations-hub">
+              <span class="recommendations-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              <span class="recommendations-label" id="recommendations-user-name">Your Profile</span>
+            </div>
+          </div>
+          <div id="recommendations-grid" class="recommendations-nodes"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <h2 id="newsletter-heading" class="section-title">Stay in the Loop</h2>
+        <p class="section-subtitle">Get updates on new resources, events, and community news</p>
+        <form id="newsletter-form" class="newsletter-form" action="#" method="post" aria-label="Newsletter signup">
+          <div class="newsletter-fields">
+            <label for="newsletter-email" class="visually-hidden">Email</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p id="newsletter-message" class="newsletter-message" aria-live="polite" hidden></p>
+          <div class="newsletter-trust">
+            <span class="newsletter-trust-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              No spam, ever
+            </span>
+            <span class="newsletter-trust-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Privacy respected
+            </span>
+            <span class="newsletter-trust-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              Unsubscribe anytime
+            </span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/user-menu.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/card3d.js"></script>
+  <script src="js/personalization.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var grid = document.getElementById('category-grid');
+      if (grid && window.initCard3D) window.initCard3D(grid);
+      var eventsList = document.getElementById('home-events-list');
+      if (eventsList) {
+        fetch('data/events.json').then(function(r) { return r.ok ? r.json() : []; }).then(function(events) {
+          var featured = events.filter(function(e) { return e.featured; });
+          var list = featured.length >= 3 ? featured.slice(0, 4) : events.slice(0, 4);
+          function esc(s) { if (!s) return ''; var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+          var canSaveEvent = typeof saveEvent === 'function';
+          eventsList.innerHTML = list.map(function(e) {
+            var d = e.date ? new Date(e.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '';
+            var loc = e.location && e.location.name ? e.location.name : (e.location && e.location.virtual ? 'Virtual' : '');
+            var link = e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener" class="btn btn-ghost">Learn more</a>' : '';
+            var eventId = e.id || e.slug || ('evt-' + esc(e.title).replace(/\s+/g, '-').toLowerCase());
+            var bookmarkBtn = canSaveEvent ? '<button type="button" class="btn btn-ghost btn-bookmark-event" data-event-id="' + esc(eventId) + '" title="Save event">♡ Save</button>' : '';
+            return '<article class="home-event-card" data-event-id="' + esc(eventId) + '">' +
+              '<p class="event-date">' + esc(d) + '</p>' +
+              '<h3 class="event-title">' + esc(e.title) + '</h3>' +
+              '<p class="event-meta">' + esc(e.time || '') + (loc ? ' · ' + esc(loc) : '') + '</p>' +
+              (link ? link : '') + (bookmarkBtn ? ' ' + bookmarkBtn : '') +
+              '</article>';
+          }).join('');
+          if (canSaveEvent && typeof getSavedEvents === 'function') {
+            getSavedEvents().then(function(saved) {
+              var set = {}; saved.forEach(function(s) { set[s] = true; });
+              eventsList.querySelectorAll('.home-event-card[data-event-id]').forEach(function(card) {
+                var id = card.getAttribute('data-event-id');
+                if (set[id]) card.classList.add('is-saved');
+              });
+              eventsList.querySelectorAll('.btn-bookmark-event').forEach(function(btn) {
+                var id = btn.getAttribute('data-event-id');
+                if (set[id]) { btn.classList.add('is-saved'); btn.textContent = '♥ Saved'; }
+              });
+            });
+            eventsList.addEventListener('click', function(ev) {
+              var btn = ev.target.closest('.btn-bookmark-event');
+              if (!btn) return;
+              ev.preventDefault();
+              var id = btn.getAttribute('data-event-id');
+              var card = btn.closest('.home-event-card');
+              if (card && card.classList.contains('is-saved')) {
+                unsaveEvent(id).then(function(r) { if (r && r.success) { card.classList.remove('is-saved'); btn.textContent = '♡ Save'; } });
+              } else {
+                saveEvent(id).then(function(r) { if (r && r.success) { card.classList.add('is-saved'); btn.textContent = '♥ Saved'; } });
+              }
+            });
+          }
+        }).catch(function() { eventsList.innerHTML = '<p>Events load soon. <a href="events.html">View events page</a>.</p>'; });
+      }
+      var newsletterForm = document.getElementById('newsletter-form');
+      if (newsletterForm) {
+        newsletterForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          var msg = document.getElementById('newsletter-message');
+          if (msg) {
+            msg.textContent = 'Thanks for subscribing! (This is a demo—no backend.)';
+            msg.hidden = false;
+          }
+        });
+      }
+      var testimonialsEl = document.getElementById('home-testimonials');
+      var copyEl = document.getElementById('home-testimonials-copy');
+      if (testimonialsEl) {
+        fetch('data/testimonials.json').then(function(r) { return r.ok ? r.json() : []; }).then(function(tests) {
+          var list = tests;
+          function esc(s) { if (!s) return ''; var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+          function cardHtml(t) {
+            var avatarUrl = 'https://ui-avatars.com/api/?name=' + encodeURIComponent(t.authorName || 'A') + '&size=64&background=6B8F71&color=fff';
+            return '<blockquote class="testimonial-marquee-card">' +
+              '<img src="' + avatarUrl + '" alt="" class="testimonial-marquee-avatar" width="64" height="64" loading="lazy">' +
+              '<p class="testimonial-marquee-quote">"' + esc(t.quote) + '"</p>' +
+              '<footer><strong>' + esc(t.authorName) + '</strong>' + (t.authorRole ? ', ' + esc(t.authorRole) : '') + '</footer>' +
+              '</blockquote>';
+          }
+          var cards = list.map(cardHtml).join('');
+          testimonialsEl.innerHTML = cards;
+          if (copyEl) copyEl.innerHTML = cards;
+        }).catch(function() {
+          testimonialsEl.innerHTML = '<p><a href="testimonials.html">Read testimonials</a></p>';
+          if (copyEl) copyEl.innerHTML = '';
+        });
+      }
+    });
+    
+    // Logout handler
+    async function handleLogout() {
+      const result = await signOut();
+      if (result.success) {
+        window.location.reload();
+      }
+    }
+  </script>
+</body>
+</html>

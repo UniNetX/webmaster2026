@@ -1,0 +1,146 @@
+[
+  {
+    "id": "t-001",
+    "quote": "Second Harvest helped my family when we had nothing. The staff was kind and the food was fresh. We're back on our feet now.",
+    "authorName": "Maria R.",
+    "authorRole": "Parent",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-001"
+  },
+  {
+    "id": "t-002",
+    "quote": "Crisis Assistance Ministry kept us in our home. They didn't judge—they just helped. Forever grateful.",
+    "authorName": "James T.",
+    "authorRole": "Father of two",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-002"
+  },
+  {
+    "id": "t-003",
+    "quote": "As a teacher at a Title I school, Classroom Central is a lifeline. My students get supplies they wouldn't otherwise have.",
+    "authorName": "Sarah K.",
+    "authorRole": "Teacher",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-003"
+  },
+  {
+    "id": "t-004",
+    "quote": "Care Ring gave me affordable health care when I had no insurance. The doctors and staff treated me with respect.",
+    "authorName": "David L.",
+    "authorRole": "Patient",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-004"
+  },
+  {
+    "id": "t-005",
+    "quote": "NAMI's support group helped me understand my daughter's illness and how to support her. I'm not alone anymore.",
+    "authorName": "Linda M.",
+    "authorRole": "Family member",
+    "organization": "NAMI Charlotte",
+    "rating": 5,
+    "resourceId": "res-014"
+  },
+  {
+    "id": "t-006",
+    "quote": "211 connected me to rental assistance in one call. I didn't know where to start—they did.",
+    "authorName": "Robert C.",
+    "authorRole": "Resident",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-029"
+  },
+  {
+    "id": "t-007",
+    "quote": "Goodwill's career center helped me rewrite my resume and land a job. Free and professional.",
+    "authorName": "Anthony W.",
+    "authorRole": "Job seeker",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-008"
+  },
+  {
+    "id": "t-008",
+    "quote": "This website made it easy to find food pantries near me. I bookmarked it and tell everyone about it.",
+    "authorName": "Patricia H.",
+    "authorRole": "Community member",
+    "organization": null,
+    "rating": 5,
+    "resourceId": null
+  },
+  {
+    "id": "t-009",
+    "quote": "Loaves & Fishes gave us a week of groceries when we had nothing. The volunteers were so kind.",
+    "authorName": "Carmen S.",
+    "authorRole": "Parent",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-041"
+  },
+  {
+    "id": "t-010",
+    "quote": "Urban Ministry Center let me shower, get mail, and connect with housing. They saved my life.",
+    "authorName": "Michael D.",
+    "authorRole": "Formerly homeless",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-042"
+  },
+  {
+    "id": "t-011",
+    "quote": "Legal Aid helped me fight my eviction. I'm still in my apartment thanks to them.",
+    "authorName": "Jennifer L.",
+    "authorRole": "Tenant",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-043"
+  },
+  {
+    "id": "t-012",
+    "quote": "CIS connected my son to a mentor and after-school help. His grades improved so much.",
+    "authorName": "Rosa M.",
+    "authorRole": "Parent",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-045"
+  },
+  {
+    "id": "t-013",
+    "quote": "A Child's Place made sure my kids had supplies and stayed in school when we were in a shelter.",
+    "authorName": "Tina W.",
+    "authorRole": "Parent",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-056"
+  },
+  {
+    "id": "t-014",
+    "quote": "Time Out Youth gave me a safe place when my family didn't accept me. I'm not alone anymore.",
+    "authorName": "Jordan K.",
+    "authorRole": "Youth",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-066"
+  },
+  {
+    "id": "t-015",
+    "quote": "NC Works helped me with my resume and I got a job within a month. Free and professional.",
+    "authorName": "Marcus T.",
+    "authorRole": "Job seeker",
+    "organization": null,
+    "rating": 5,
+    "resourceId": "res-053"
+  },
+  {
+    "id": "t-016",
+    "quote": "I found housing help, food, and a doctor all through this hub. Everything in one place.",
+    "authorName": "Linda P.",
+    "authorRole": "Community member",
+    "organization": null,
+    "rating": 5,
+    "resourceId": null
+  }
+]

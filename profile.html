@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile | Charlotte Connect</title>
+  <meta name="description" content="Manage your account, activity, and quick links to Charlotte Connect resources.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main page-profile">
+    <div class="profile-hero">
+      <div class="container container--profile">
+        <div class="profile-header">
+          <div class="profile-avatar-large" id="profile-avatar-large">U</div>
+          <h1 class="profile-name" id="profile-name">Loading...</h1>
+          <p class="profile-email" id="profile-email"></p>
+          <p class="profile-meta" id="profile-meta"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container container--profile profile-content">
+      <!-- Your activity (stats) -->
+      <section class="profile-section profile-section--activity" aria-labelledby="activity-title">
+        <h2 class="profile-section-title" id="activity-title">Your activity</h2>
+        <p class="profile-section-desc">A quick snapshot of what you’ve saved on Charlotte Connect.</p>
+        <div class="profile-stats" id="profile-stats">
+          <div class="profile-stat-card">
+            <span class="profile-stat-value" id="stat-saved-resources">0</span>
+            <span class="profile-stat-label">Resources saved</span>
+            <a href="saved.html" class="profile-stat-link">View saved items</a>
+          </div>
+          <div class="profile-stat-card">
+            <span class="profile-stat-value" id="stat-saved-events">0</span>
+            <span class="profile-stat-label">Events saved</span>
+            <a href="saved.html#events" class="profile-stat-link">View saved events</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick actions -->
+      <section class="profile-section profile-section--actions" aria-labelledby="actions-title">
+        <h2 class="profile-section-title" id="actions-title">Quick actions</h2>
+        <p class="profile-section-desc">Get help or contribute to the community.</p>
+        <div class="profile-actions">
+          <a href="get-help.html" class="profile-action-card profile-action-card--primary">
+            <span class="profile-action-title">Get help now</span>
+            <span class="profile-action-desc">Find support, hotlines, and immediate resources</span>
+          </a>
+          <a href="directory.html" class="profile-action-card">
+            <span class="profile-action-title">Browse directory</span>
+            <span class="profile-action-desc">Search 81+ organizations by category</span>
+          </a>
+          <a href="events.html" class="profile-action-card">
+            <span class="profile-action-title">Upcoming events</span>
+            <span class="profile-action-desc">Workshops, support groups, and resource fairs</span>
+          </a>
+          <a href="submit.html" class="profile-action-card">
+            <span class="profile-action-title">Submit a resource</span>
+            <span class="profile-action-desc">Suggest an organization we should add</span>
+          </a>
+          <a href="volunteer.html" class="profile-action-card">
+            <span class="profile-action-title">Volunteer</span>
+            <span class="profile-action-desc">Find volunteer opportunities in Charlotte</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Account -->
+      <section class="profile-section profile-section--account" aria-labelledby="account-title">
+        <h2 class="profile-section-title" id="account-title">Account</h2>
+        <p class="profile-section-desc">Manage your account and security.</p>
+        <div class="profile-account-actions">
+          <a href="reset-password.html" class="profile-account-link">Change password</a>
+          <button type="button" class="profile-account-link profile-account-link--signout" onclick="handleLogout()">Sign out</button>
+        </div>
+      </section>
+
+      <!-- Need help -->
+      <section class="profile-section profile-section--support" aria-labelledby="support-title">
+        <h2 class="profile-section-title" id="support-title">Need help?</h2>
+        <p class="profile-section-desc">Answers and contact options.</p>
+        <div class="profile-support-links">
+          <a href="faq.html" class="profile-support-link">FAQ</a>
+          <a href="contact.html" class="profile-support-link">Contact us</a>
+          <a href="about.html" class="profile-support-link">About Charlotte Connect</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/user-menu.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    function initProfile() {
+      var authRef = typeof auth !== 'undefined' ? auth : null;
+      if (!authRef) {
+        setTimeout(function() {
+          if (typeof auth === 'undefined' || !auth) {
+            window.location.href = 'login.html';
+          } else {
+            initProfile();
+          }
+        }, 150);
+        return;
+      }
+      authRef.onAuthStateChanged(async function(user) {
+        if (!user) {
+          window.location.href = 'login.html';
+          return;
+        }
+        var displayName = user.displayName || user.email.split('@')[0];
+        var initials = displayName.split(' ').map(function(n) { return n[0]; }).join('').toUpperCase().slice(0, 2);
+        var nameEl = document.getElementById('profile-name');
+        var emailEl = document.getElementById('profile-email');
+        var metaEl = document.getElementById('profile-meta');
+        var avatarEl = document.getElementById('profile-avatar-large');
+        if (nameEl) nameEl.textContent = displayName;
+        if (emailEl) emailEl.textContent = user.email;
+        if (avatarEl) avatarEl.textContent = initials;
+        if (metaEl && user.metadata && user.metadata.creationTime) {
+          var d = new Date(user.metadata.creationTime);
+          metaEl.textContent = 'Member since ' + d.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+        }
+        await updateActivityStats();
+      });
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initProfile);
+    } else {
+      initProfile();
+    }
+
+    async function updateActivityStats() {
+      var savedResEl = document.getElementById('stat-saved-resources');
+      var savedEvtEl = document.getElementById('stat-saved-events');
+      if (typeof getSavedResources === 'function') {
+        var slugs = await getSavedResources();
+        if (savedResEl) savedResEl.textContent = slugs.length;
+      }
+      if (typeof getSavedEvents === 'function') {
+        var eventIds = await getSavedEvents();
+        if (savedEvtEl) savedEvtEl.textContent = eventIds.length;
+      }
+    }
+
+    async function handleLogout() {
+      var result = await signOut();
+      if (result.success) {
+        window.location.href = 'index.html';
+      }
+    }
+  </script>
+</body>
+</html>

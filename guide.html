@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guide - Charlotte Connect">
+  <title>Guide | Charlotte Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+            <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="container">
+      <div id="guide-detail" aria-live="polite">
+        <p>Loading guide… Use ?slug=how-to-find-food-assistance</p>
+      </div>
+      <p><a href="guides.html">← All Guides</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/guides.js"></script>
+  <script>
+    (function() {
+      var slug = new URLSearchParams(window.location.search).get('slug');
+      var container = document.getElementById('guide-detail');
+      if (!slug || !container) return;
+      fetch('data/guides.json').then(function(r) { return r.ok ? r.json() : []; }).then(function(guides) {
+        var g = guides.filter(function(x) { return x.slug === slug; })[0];
+        if (!g) { container.innerHTML = '<p>Guide not found. <a href="guides.html">Browse guides</a>.</p>'; return; }
+        function esc(s) { if (!s) return ''; var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+        var stepsHtml = (g.steps || []).map(function(s, i) {
+          return '<div class="guide-step"><span class="step-number">' + (i + 1) + '</span><h3 class="step-title">' + esc(s.title) + '</h3><p class="step-body">' + esc(s.body) + '</p></div>';
+        }).join('');
+        var resourcesHtml = (g.resources && g.resources.length) ? '<p><a href="directory.html" class="btn btn-primary">View related resources in directory</a></p>' : '';
+        container.innerHTML = '<h1 class="section-title">' + esc(g.title) + '</h1><p class="section-subtitle">' + esc(g.summary) + '</p><div class="guide-steps">' + stepsHtml + '</div>' + resourcesHtml;
+        document.title = esc(g.title) + ' | Charlotte Connect';
+      }).catch(function() { container.innerHTML = '<p>Could not load guide.</p>'; });
+    })();
+  </script>
+</body>
+</html>

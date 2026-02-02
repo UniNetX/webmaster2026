@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Charlotte Connect - Your Guide to the Queen City's 300+ community resources.">
+  <title>About | Charlotte Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+            <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="about-hero about-hero-cream" role="banner">
+      <div class="container">
+        <h1 class="about-hero-title">About Charlotte Connect</h1>
+        <p class="about-hero-subtitle">Your Guide to the Queen City's Resources</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <section class="about-section" aria-labelledby="mission-heading">
+            <h2 id="mission-heading" class="about-heading">Mission</h2>
+            <p>Charlotte Connect exists to connect residents of Charlotte and the greater region with the community resources they need. We believe everyone deserves easy access to food, housing, health care, education, employment, legal aid, mental health support, and crisis services. Our mission is to make that access simple: one hub, searchable and filterable, so no one has to navigate alone.</p>
+          </section>
+
+          <section class="about-section" aria-labelledby="story-heading">
+            <h2 id="story-heading" class="about-heading">Our Story</h2>
+            <p>Charlotte is home to 813+ verified nonprofits and countless programs—from Second Harvest Food Bank serving 950,000 people across 24 counties, to Crisis Assistance Ministry preventing homelessness for 15,000+ families each year. Yet finding the right help can feel overwhelming. Charlotte Connect was created to change that. We built a single, searchable directory so residents can find food, housing, health care, legal aid, and more without digging through multiple sites. Launched as a TSA Webmaster 2026 project, our goal is to make community resources accessible to everyone in the Queen City.</p>
+          </section>
+
+          <section class="about-section" aria-labelledby="verify-heading">
+            <h2 id="verify-heading" class="about-heading">How We Verify</h2>
+            <p>Resources in our directory are verified using publicly available information from official organization websites, 211 databases, SHARE Charlotte, United Way of Central Carolinas, and other trusted regional sources. We list contact information, hours, and services as reported by each organization. We update listings regularly and encourage users to confirm details (hours, eligibility) directly with the organization before visiting. If you notice an error, <a href="contact.html">contact us</a> or use our <a href="submit.html">Submit a Resource</a> form to suggest a correction.</p>
+          </section>
+
+          <section class="about-section" aria-labelledby="team-heading">
+            <h2 id="team-heading" class="about-heading">Team</h2>
+            <p>Charlotte Connect is built and maintained by the Charlotte Connect team as a project for TSA Webmaster 2026. Our goal is to create a user-centered community resource hub that enhances access to services for end users across the Queen City.</p>
+          </section>
+
+          <section class="about-section" aria-labelledby="updates-heading">
+            <h2 id="updates-heading" class="about-heading">Updates</h2>
+            <p>Our directory and content are reviewed and updated on an ongoing basis. Last major update: <strong>January 2026</strong>. Charlotte has 813+ verified nonprofits and 12+ major service categories; our directory is structured to scale to 300+ resources and beyond. For data sources and references, see our <a href="references.html">References</a> page.</p>
+          </section>
+        </div>
+        <aside class="about-sidebar">
+          <div class="about-sidebar-card">
+            <img src="images/about-community.jpg" alt="Community volunteers donating goods" class="about-sidebar-img" width="400" height="260">
+            <h3 class="about-sidebar-title">Community First</h3>
+            <p>Connecting neighbors with the resources that make a difference.</p>
+          </div>
+          <div class="about-cta-wrap">
+            <a href="directory.html" class="btn btn-primary">Browse the Directory</a>
+            <a href="how-it-works.html" class="btn btn-secondary">How It Works</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

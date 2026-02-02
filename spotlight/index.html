@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spotlight on Charlotte's leading community organizations - Second Harvest, Crisis Assistance, Classroom Central.">
+  <title>Spotlights | Charlotte Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="../js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="../js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="../index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+            <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="../index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="../directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="../spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="../events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="../volunteer.html">Volunteer</a></li>
+          <li><a href="../submit.html">Submit</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../references.html">References</a></li>
+          <li id="login-btn"><a href="../login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="../profile.html" class="user-menu-link">My Profile</a>
+              <a href="../saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main page-spotlights">
+    <div class="spotlight-page-hero">
+      <div class="container">
+        <h1 class="spotlight-page-title">Community Spotlights</h1>
+        <p class="spotlight-page-subtitle">Organizations making a lasting impact in the Queen City</p>
+        <div class="spotlight-impact-strip">
+          <div class="spotlight-impact-item">
+            <span class="spotlight-impact-value">950K+</span>
+            <span class="spotlight-impact-label">People served annually</span>
+          </div>
+          <div class="spotlight-impact-item">
+            <span class="spotlight-impact-value">4</span>
+            <span class="spotlight-impact-label">Featured organizations</span>
+          </div>
+          <div class="spotlight-impact-item">
+            <span class="spotlight-impact-value">24</span>
+            <span class="spotlight-impact-label">Counties reached</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <p class="spotlight-intro">Our spotlights highlight Charlotte organizations doing exceptional work in food security, housing stability, and education. Each profile includes impact metrics, services, and how to get help.</p>
+
+      <div class="spotlights-index-grid">
+        <article class="spotlight-index-card">
+          <a href="second-harvest.html" class="spotlight-index-link">
+            <div class="spotlight-index-img" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80');"></div>
+            <div class="spotlight-index-body">
+              <span class="spotlight-index-label">Featured</span>
+              <h2 class="spotlight-index-title">Second Harvest Food Bank of Metrolina</h2>
+              <p class="spotlight-index-desc">Serving 950,000 people across 24 counties. Emergency food, BackPack program, Mobile Pantries.</p>
+              <span class="spotlight-read-btn btn btn-primary">Read spotlight →</span>
+            </div>
+          </a>
+        </article>
+        <article class="spotlight-index-card">
+          <a href="crisis-assistance.html" class="spotlight-index-link">
+            <div class="spotlight-index-img" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80');"></div>
+            <div class="spotlight-index-body">
+              <span class="spotlight-index-label">Spotlight</span>
+              <h2 class="spotlight-index-title">Crisis Assistance Ministry</h2>
+              <p class="spotlight-index-desc">Prevents homelessness for 15,000+ families annually through rental and utility assistance.</p>
+              <span class="spotlight-read-btn btn btn-secondary">Read spotlight →</span>
+            </div>
+          </a>
+        </article>
+        <article class="spotlight-index-card">
+          <a href="classroom-central.html" class="spotlight-index-link">
+            <div class="spotlight-index-img" style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80');"></div>
+            <div class="spotlight-index-body">
+              <span class="spotlight-index-label">Spotlight</span>
+              <h2 class="spotlight-index-title">Classroom Central</h2>
+              <p class="spotlight-index-desc">$15M+ in school supplies to 84,000+ students. Free teacher supply stores and backpacks.</p>
+              <span class="spotlight-read-btn btn btn-secondary">Read spotlight →</span>
+            </div>
+          </a>
+        </article>
+        <article class="spotlight-index-card">
+          <a href="roof-above.html" class="spotlight-index-link">
+            <div class="spotlight-index-img" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80');"></div>
+            <div class="spotlight-index-body">
+              <span class="spotlight-index-label">Spotlight</span>
+              <h2 class="spotlight-index-title">Roof Above</h2>
+              <p class="spotlight-index-desc">Charlotte's lead organization for homelessness services. Shelter, outreach, and housing navigation.</p>
+              <span class="spotlight-read-btn btn btn-secondary">Read spotlight →</span>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <div class="spotlight-more">
+        <h2 class="about-heading">Explore more resources</h2>
+        <p>Find 80+ community resources in our searchable directory. Filter by category, accessibility, and location.</p>
+        <p><a href="../directory.html" class="btn btn-primary">Browse full directory</a> <a href="../how-it-works.html" class="btn btn-ghost">How it works</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="../directory.html">Directory</a></li>
+            <li><a href="index.html">Spotlights</a></li>
+            <li><a href="../volunteer.html">Volunteer</a></li>
+            <li><a href="../events.html">Events</a></li>
+            <li><a href="../how-it-works.html">How It Works</a></li>
+            <li><a href="../guides.html">Guides</a></li>
+            <li><a href="../get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="../submit.html">Submit a Resource</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../testimonials.html">Testimonials</a></li>
+            <li><a href="../faq.html">FAQ</a></li>
+            <li><a href="../references.html">References</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/nav-dropdowns.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

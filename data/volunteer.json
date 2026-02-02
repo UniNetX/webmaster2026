@@ -1,0 +1,106 @@
+[
+  {
+    "id": "vol-001",
+    "name": "Second Harvest Food Bank",
+    "slug": "second-harvest-food-bank",
+    "category": "Food Assistance",
+    "description": "Sort and pack food, staff mobile pantries, or support the BackPack Program. Volunteers are the backbone of hunger relief across 24 counties.",
+    "opportunity": "Warehouse sorting, mobile pantry, BackPack packing",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80",
+    "website": "https://www.secondharvestmetrolina.org/volunteer/",
+    "spotlight": "spotlight/second-harvest.html"
+  },
+  {
+    "id": "vol-002",
+    "name": "Loaves & Fishes",
+    "slug": "loaves-and-fishes",
+    "category": "Food Assistance",
+    "description": "Help stock and run emergency food pantries across Mecklenburg County. Volunteers greet guests, sort donations, and pack groceries.",
+    "opportunity": "Pantry volunteers, food sorting, intake",
+    "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80",
+    "website": "https://www.loavesandfishes.org/volunteer"
+  },
+  {
+    "id": "vol-003",
+    "name": "Crisis Assistance Ministry",
+    "slug": "crisis-assistance-ministry",
+    "category": "Housing & Shelter",
+    "description": "Sort donations, staff the free store, or help with administrative tasks. Your time helps prevent homelessness for thousands of families.",
+    "opportunity": "Free store, donation sorting, front desk",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80",
+    "website": "https://www.crisisassistance.org/volunteer",
+    "spotlight": "spotlight/crisis-assistance.html"
+  },
+  {
+    "id": "vol-004",
+    "name": "Classroom Central",
+    "slug": "classroom-central",
+    "category": "Education & Youth",
+    "description": "Sort school supplies, stock the teacher store, or help with back-to-school drives. Teachers shop free; you make it possible.",
+    "opportunity": "Supply sorting, teacher store, distribution",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80",
+    "website": "https://www.classroomcentral.org/volunteer",
+    "spotlight": "spotlight/classroom-central.html"
+  },
+  {
+    "id": "vol-005",
+    "name": "Roof Above",
+    "slug": "roof-above",
+    "category": "Housing & Shelter",
+    "description": "Serve meals, staff the day center, or join outreach. Help provide shelter, showers, and hope to neighbors experiencing homelessness.",
+    "opportunity": "Meal service, day center, outreach",
+    "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80",
+    "website": "https://www.roofabove.org/volunteer/",
+    "spotlight": "spotlight/roof-above.html"
+  },
+  {
+    "id": "vol-006",
+    "name": "Habitat for Humanity",
+    "slug": "habitat-charlotte",
+    "category": "Housing & Shelter",
+    "description": "Build homes alongside partner families. No experience needed—construction leads train volunteers. Help create affordable homeownership.",
+    "opportunity": "Construction, ReStore, office support",
+    "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80",
+    "website": "https://www.habitatcltregion.org/volunteer"
+  },
+  {
+    "id": "vol-007",
+    "name": "Heart Math Tutoring",
+    "slug": "heart-math-tutoring",
+    "category": "Education & Youth",
+    "description": "Tutor elementary students in math during the school day. One hour a week builds skills and confidence. Curriculum and training provided.",
+    "opportunity": "One-on-one math tutoring",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80",
+    "website": "https://www.heartmathtutoring.org/volunteer"
+  },
+  {
+    "id": "vol-008",
+    "name": "Meals on Wheels",
+    "slug": "meals-on-wheels-charlotte",
+    "category": "Senior Services",
+    "description": "Deliver meals and a friendly visit to homebound seniors. Routes are flexible; even one day a week makes a difference.",
+    "opportunity": "Meal delivery, kitchen prep",
+    "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80",
+    "website": "https://www.mowcharlotte.org/volunteer"
+  },
+  {
+    "id": "vol-009",
+    "name": "SHARE Charlotte",
+    "slug": "share-charlotte",
+    "category": "Community Development",
+    "description": "Connect with 800+ local nonprofits. Volunteer matching, giving campaigns, and events. Find the cause that fits your skills and schedule.",
+    "opportunity": "Various—browse by interest",
+    "image": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&q=80",
+    "website": "https://www.sharecharlotte.org"
+  },
+  {
+    "id": "vol-010",
+    "name": "Communities In Schools",
+    "slug": "communities-in-schools",
+    "category": "Education & Youth",
+    "description": "Mentor students, tutor, or support after-school programs. Site coordinators place volunteers in Charlotte-Mecklenburg Schools.",
+    "opportunity": "Mentoring, tutoring, after-school",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80",
+    "website": "https://www.cischarlotte.org/volunteer"
+  }
+]

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Charlotte Connect</title>
+  <meta name="description" content="Create a Charlotte Connect account to save resources, get personalized recommendations, and engage with your community.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="page-main">
+    <div class="auth-container">
+      <div class="auth-card">
+        <div class="auth-header">
+          <h1 class="auth-title">Create your account</h1>
+          <p class="auth-subtitle">Join Charlotte Connect to save resources, get personalized recommendations, and stay connected with your community</p>
+        </div>
+
+        <!-- Error/Success Messages -->
+        <div id="auth-message" class="auth-message" style="display: none;" role="alert"></div>
+
+        <!-- Sign Up Form -->
+        <form id="signup-form" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="display-name" class="form-label">Full name</label>
+            <input 
+              type="text" 
+              id="display-name" 
+              name="displayName" 
+              class="form-input" 
+              placeholder="John Doe"
+              required
+              autocomplete="name"
+            >
+            <span class="form-error" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email address</label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              class="form-input" 
+              placeholder="you@example.com"
+              required
+              autocomplete="email"
+            >
+            <span class="form-error" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="password" class="form-label">Password</label>
+            <input 
+              type="password" 
+              id="password" 
+              name="password" 
+              class="form-input" 
+              placeholder="At least 8 characters"
+              required
+              autocomplete="new-password"
+              minlength="8"
+            >
+            <span class="form-hint">Must be at least 8 characters</span>
+            <span class="form-error" id="password-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="confirm-password" class="form-label">Confirm password</label>
+            <input 
+              type="password" 
+              id="confirm-password" 
+              name="confirmPassword" 
+              class="form-input" 
+              placeholder="Re-enter your password"
+              required
+              autocomplete="new-password"
+            >
+            <span class="form-error" id="confirm-password-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="terms" name="terms" required>
+              <span>I agree to the <a href="about.html" class="link-primary">Terms of Service</a> and <a href="about.html" class="link-primary">Privacy Policy</a></span>
+            </label>
+            <span class="form-error" id="terms-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="signup-btn-submit">
+            <span class="btn-text">Create account</span>
+            <span class="btn-loader" style="display: none;">
+              <svg class="spinner" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <circle class="spinner-circle" cx="12" cy="12" r="10" fill="none" stroke-width="3"></circle>
+              </svg>
+            </span>
+          </button>
+        </form>
+
+        <!-- Login Link -->
+        <div class="auth-footer">
+          <p class="auth-footer-text">
+            Already have an account? 
+            <a href="login.html" class="link-primary">Sign in</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    async function handleLogout() {
+      const result = await signOut();
+      if (result.success) window.location.reload();
+    }
+  </script>
+  <script>
+    // Sign up form handler
+    document.getElementById('signup-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      // Clear previous errors
+      document.getElementById('name-error').textContent = '';
+      document.getElementById('email-error').textContent = '';
+      document.getElementById('password-error').textContent = '';
+      document.getElementById('confirm-password-error').textContent = '';
+      document.getElementById('terms-error').textContent = '';
+      document.getElementById('auth-message').style.display = 'none';
+      
+      // Get form values
+      const displayName = document.getElementById('display-name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirm-password').value;
+      const termsAccepted = document.getElementById('terms').checked;
+      
+      // Validation
+      let hasError = false;
+      
+      if (!displayName) {
+        document.getElementById('name-error').textContent = 'Name is required';
+        hasError = true;
+      }
+      
+      if (!email) {
+        document.getElementById('email-error').textContent = 'Email is required';
+        hasError = true;
+      } else if (!isValidEmail(email)) {
+        document.getElementById('email-error').textContent = 'Please enter a valid email address';
+        hasError = true;
+      }
+      
+      if (!password) {
+        document.getElementById('password-error').textContent = 'Password is required';
+        hasError = true;
+      } else if (password.length < 8) {
+        document.getElementById('password-error').textContent = 'Password must be at least 8 characters';
+        hasError = true;
+      }
+      
+      if (!confirmPassword) {
+        document.getElementById('confirm-password-error').textContent = 'Please confirm your password';
+        hasError = true;
+      } else if (password !== confirmPassword) {
+        document.getElementById('confirm-password-error').textContent = 'Passwords do not match';
+        hasError = true;
+      }
+      
+      if (!termsAccepted) {
+        document.getElementById('terms-error').textContent = 'You must agree to the Terms of Service';
+        hasError = true;
+      }
+      
+      if (hasError) {
+        return;
+      }
+      
+      // Show loading state
+      const submitBtn = document.getElementById('signup-btn-submit');
+      const btnText = submitBtn.querySelector('.btn-text');
+      const btnLoader = submitBtn.querySelector('.btn-loader');
+      submitBtn.disabled = true;
+      btnText.style.display = 'none';
+      btnLoader.style.display = 'inline-block';
+      
+      // Attempt sign up
+      const result = await signUpWithEmail(email, password, displayName);
+      
+      if (result.success) {
+        // Show success message
+        showMessage('Account created successfully! Redirecting...', 'success');
+        
+        // Redirect to homepage after short delay
+        setTimeout(function() {
+          window.location.href = 'index.html';
+        }, 1500);
+      } else {
+        // Show error message
+        showMessage(getErrorMessage(result.error), 'error');
+        
+        // Reset button state
+        submitBtn.disabled = false;
+        btnText.style.display = 'inline';
+        btnLoader.style.display = 'none';
+      }
+    });
+    
+    // Email validation helper
+    function isValidEmail(email) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+    
+    // Helper function to show messages
+    function showMessage(message, type) {
+      const messageEl = document.getElementById('auth-message');
+      messageEl.textContent = message;
+      messageEl.className = 'auth-message auth-message-' + type;
+      messageEl.style.display = 'block';
+      
+      // Scroll to message
+      messageEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+    
+    // Helper function to get user-friendly error messages
+    function getErrorMessage(error) {
+      if (error.includes('email-already-in-use')) {
+        return 'An account with this email already exists. Please sign in instead.';
+      } else if (error.includes('invalid-email')) {
+        return 'Please enter a valid email address.';
+      } else if (error.includes('weak-password')) {
+        return 'Password is too weak. Please use a stronger password.';
+      } else {
+        return 'An error occurred creating your account. Please try again.';
+      }
+    }
+    
+    // Redirect if already logged in
+    if (typeof auth !== 'undefined' && auth) {
+      auth.onAuthStateChanged(function(user) {
+        if (user && window.location.pathname.includes('signup.html')) {
+          window.location.href = 'profile.html';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

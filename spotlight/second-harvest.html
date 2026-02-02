@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Second Harvest Food Bank of Metrolina - Spotlight. Serves 950,000 people across 24 counties.">
+  <title>Second Harvest Food Bank | Charlotte Connect Spotlight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="../js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="../js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="../index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+            <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="../index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="../directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="../spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="../events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="../volunteer.html">Volunteer</a></li>
+          <li><a href="../submit.html">Submit</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../references.html">References</a></li>
+          <li id="login-btn"><a href="../login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="../profile.html" class="user-menu-link">My Profile</a>
+              <a href="../saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="container">
+      <h1 class="section-title">Spotlight: Second Harvest Food Bank of Metrolina</h1>
+      <p class="section-subtitle">One of the largest food banks in the Southeast—serving 950,000 people across 24 counties</p>
+
+      <p>Founded in 1981, Second Harvest Food Bank of Metrolina has grown into a vital resource for communities throughout the Carolinas. Through innovative programs like the BackPack Program for children, Senior Groceries, and Mobile Pantries, they ensure that nutritious food reaches those who need it most. Their mission is to end hunger by providing access to food and fostering a hunger-free community for all.</p>
+
+      <section class="spotlight-metrics" aria-labelledby="impact-heading">
+        <h2 id="impact-heading" class="about-heading">Impact by the numbers</h2>
+        <div class="spotlight-metrics-grid">
+          <div class="spotlight-metric"><span class="spotlight-metric-value">950,000+</span><span class="spotlight-metric-label">People served</span></div>
+          <div class="spotlight-metric"><span class="spotlight-metric-value">79 million+</span><span class="spotlight-metric-label">Meals provided</span></div>
+          <div class="spotlight-metric"><span class="spotlight-metric-value">800+</span><span class="spotlight-metric-label">Partner agencies</span></div>
+          <div class="spotlight-metric"><span class="spotlight-metric-value">24</span><span class="spotlight-metric-label">Counties</span></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="services-heading">
+        <h2 id="services-heading" class="about-heading">Services</h2>
+        <ul class="get-help-list">
+          <li>Emergency Food Distribution</li>
+          <li>BackPack Program (weekend meals for children)</li>
+          <li>Senior Groceries Program</li>
+          <li>Mobile Food Pantries</li>
+          <li>Kids Café (after-school meals)</li>
+          <li>Healthy Opportunities (fresh produce)</li>
+          <li>Volunteer opportunities and partner agency support</li>
+        </ul>
+      </section>
+
+      <section class="spotlight-get-help" aria-labelledby="get-help-heading">
+        <h2 id="get-help-heading" class="about-heading">How to get help</h2>
+        <p><strong>Phone:</strong> <a href="tel:7043761785">(704) 376-1785</a></p>
+        <p><strong>Website:</strong> <a href="https://www.secondharvestmetrolina.org" target="_blank" rel="noopener">secondharvestmetrolina.org</a></p>
+        <p><strong>Address:</strong> 500 Spratt Street, Charlotte, NC 28206</p>
+        <p>Services are available to all in need. No income verification required for emergency food assistance.</p>
+      </section>
+
+      <p><a href="../resource.html?slug=second-harvest-food-bank" class="btn btn-primary">View Full Resource</a> <a href="roof-above.html" class="btn btn-ghost">← Roof Above</a> <a href="crisis-assistance.html" class="btn btn-ghost">Crisis Assistance →</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="../directory.html">Directory</a></li>
+            <li><a href="index.html">Spotlights</a></li>
+            <li><a href="../volunteer.html">Volunteer</a></li>
+            <li><a href="../events.html">Events</a></li>
+            <li><a href="../how-it-works.html">How It Works</a></li>
+            <li><a href="../guides.html">Guides</a></li>
+            <li><a href="../get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="../submit.html">Submit a Resource</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../testimonials.html">Testimonials</a></li>
+            <li><a href="../faq.html">FAQ</a></li>
+            <li><a href="../references.html">References</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/nav-dropdowns.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

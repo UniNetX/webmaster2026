@@ -1,0 +1,5221 @@
+[
+  {
+    "id": "res-001",
+    "name": "Second Harvest Food Bank of Metrolina",
+    "slug": "second-harvest-food-bank",
+    "category": [
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Emergency Food",
+      "Food Pantry",
+      "Mobile Pantries",
+      "Hunger Relief"
+    ],
+    "description": "Second Harvest Food Bank of Metrolina is one of the largest food banks in the Southeast, serving 950,000 people across 24 counties in North Carolina and South Carolina through a network of 800+ partner agencies.",
+    "longDescription": "Founded in 1981, Second Harvest Food Bank has grown to become a vital resource for communities throughout the Carolinas. Through innovative programs like the BackPack Program for children, Senior Groceries, and Mobile Pantries, we ensure that nutritious food reaches those who need it most. Our mission is to end hunger by providing access to food and fostering a hunger-free community for all.",
+    "address": {
+      "street": "500 Spratt Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28206",
+      "coordinates": {
+        "lat": 35.2415,
+        "lng": -80.8199
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-1785",
+      "email": "info@secondharvestmetrolina.org",
+      "website": "https://www.secondharvestmetrolina.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 5:00 PM",
+      "tuesday": "8:00 AM - 5:00 PM",
+      "wednesday": "8:00 AM - 5:00 PM",
+      "thursday": "8:00 AM - 5:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Emergency Food Distribution",
+      "BackPack Program (Weekend meals for children)",
+      "Senior Groceries Program",
+      "Mobile Food Pantries",
+      "Kids Caf\u00e9 (After-school meals)",
+      "Healthy Opportunities (Fresh produce)",
+      "Volunteer Opportunities",
+      "Partner Agency Support"
+    ],
+    "targetAudience": [
+      "Families",
+      "Children",
+      "Seniors",
+      "Low-income individuals"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Spanish Language Services",
+      "Free Services"
+    ],
+    "eligibility": "Services available to all in need. No income verification required for emergency food assistance.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": true,
+    "rating": 4.9,
+    "reviewCount": 328,
+    "images": [
+      "/images/spotlights/second-harvest-1.jpg"
+    ],
+    "logo": "/images/logos/second-harvest-logo.png",
+    "impactMetrics": {
+      "peopleServed": "950,000+",
+      "mealsProvided": "79 million+",
+      "partnerAgencies": "800+",
+      "countiesServed": "24"
+    },
+    "dateAdded": "2026-01-01",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {
+      "facebook": "https://facebook.com/secondharvestmetrolina",
+      "instagram": "@secondharvestmetrolina",
+      "twitter": "@2ndHarvestMtro"
+    }
+  },
+  {
+    "id": "res-002",
+    "name": "Crisis Assistance Ministry",
+    "slug": "crisis-assistance-ministry",
+    "category": [
+      "Housing & Shelter",
+      "Crisis Support"
+    ],
+    "subcategories": [
+      "Rental Assistance",
+      "Utility Assistance",
+      "Case Management",
+      "Job Placement"
+    ],
+    "description": "Crisis Assistance Ministry prevents homelessness for 15,000+ families annually through rental and utility assistance, job placement, and case management. 94% remain stably housed after 6 months.",
+    "longDescription": "Crisis Assistance Ministry provides emergency financial assistance and supportive services to families at risk of homelessness. Our holistic approach combines rental and utility assistance with job placement and case management to create lasting financial stability. We serve as the primary agency in Mecklenburg County for emergency assistance and have helped thousands of families stay in their homes.",
+    "address": {
+      "street": "500-A Spratt Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28206",
+      "coordinates": {
+        "lat": 35.242,
+        "lng": -80.818
+      }
+    },
+    "contact": {
+      "phone": "(704) 371-3001",
+      "email": "info@crisisassistance.org",
+      "website": "https://www.crisisassistance.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 4:00 PM",
+      "tuesday": "8:00 AM - 4:00 PM",
+      "wednesday": "8:00 AM - 4:00 PM",
+      "thursday": "8:00 AM - 4:00 PM",
+      "friday": "8:00 AM - 4:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Rental Assistance",
+      "Utility Assistance",
+      "Job Placement",
+      "Case Management",
+      "Financial Counseling",
+      "Free Store (clothing, household items)"
+    ],
+    "targetAudience": [
+      "Families",
+      "Low-income individuals",
+      "Those at risk of homelessness"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Spanish Language Services",
+      "Free Services",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Mecklenburg County residents in financial crisis. Income guidelines apply.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": true,
+    "rating": 4.8,
+    "reviewCount": 256,
+    "images": [
+      "/images/spotlights/crisis-assistance-1.jpg"
+    ],
+    "logo": "/images/logos/crisis-assistance-logo.png",
+    "impactMetrics": {
+      "familiesServed": "15,000+",
+      "successRate": "94%",
+      "freeStoreVisits": "50,000+"
+    },
+    "dateAdded": "2026-01-01",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-003",
+    "name": "Classroom Central",
+    "slug": "classroom-central",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "School Supplies",
+      "Teacher Support",
+      "Student Backpacks",
+      "Classroom Materials"
+    ],
+    "description": "Classroom Central distributes $15M+ in school supplies to 84,000+ students in low-income schools. Free teacher supply stores, student backpacks, and classroom materials. The only organization in NC doing this.",
+    "longDescription": "Classroom Central operates free teacher supply stores where educators from qualifying schools can get supplies for their students at no cost. We also provide backpacks filled with supplies and support classroom projects. Our mission is to equip students in need so they can succeed in school. We serve Title I schools across the Charlotte region.",
+    "address": {
+      "street": "2116 Wilkinson Boulevard",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28208",
+      "coordinates": {
+        "lat": 35.218,
+        "lng": -80.901
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-9066",
+      "email": "info@classroomcentral.org",
+      "website": "https://www.classroomcentral.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 4:00 PM",
+      "tuesday": "9:00 AM - 4:00 PM",
+      "wednesday": "9:00 AM - 4:00 PM",
+      "thursday": "9:00 AM - 4:00 PM",
+      "friday": "9:00 AM - 4:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Free Teacher Supply Store",
+      "Student Backpack Program",
+      "Classroom Materials",
+      "School Supply Drives",
+      "Volunteer Opportunities"
+    ],
+    "targetAudience": [
+      "Teachers",
+      "Students",
+      "Low-income schools",
+      "Title I schools"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Educators from qualifying Title I schools in the Charlotte region.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": true,
+    "rating": 4.9,
+    "reviewCount": 142,
+    "images": [
+      "/images/spotlights/classroom-central-1.jpg"
+    ],
+    "logo": "/images/logos/classroom-central-logo.png",
+    "impactMetrics": {
+      "suppliesDistributed": "$15M+",
+      "studentsReached": "84,000+",
+      "teachersServed": "5,000+"
+    },
+    "dateAdded": "2026-01-01",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-004",
+    "name": "Care Ring",
+    "slug": "care-ring",
+    "category": [
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "Primary Care",
+      "Chronic Disease",
+      "Uninsured"
+    ],
+    "description": "Care Ring provides affordable primary care and chronic disease management for uninsured and underinsured residents of Mecklenburg County.",
+    "longDescription": "Care Ring has served the Charlotte community for decades, offering medical care on a sliding fee scale. Services include primary care, chronic disease management, and health education. We focus on removing barriers to care for those who cannot afford traditional healthcare.",
+    "address": {
+      "street": "1100 Hawthorne Lane",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28203",
+      "coordinates": {
+        "lat": 35.208,
+        "lng": -80.847
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-2560",
+      "email": "info@carering.org",
+      "website": "https://www.carering.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 5:00 PM",
+      "tuesday": "8:00 AM - 5:00 PM",
+      "wednesday": "8:00 AM - 5:00 PM",
+      "thursday": "8:00 AM - 5:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Primary Care",
+      "Chronic Disease Management",
+      "Health Screenings",
+      "Sliding Fee Scale"
+    ],
+    "targetAudience": [
+      "Uninsured",
+      "Underinsured",
+      "Low-income individuals"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Spanish Language Services",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Mecklenburg County residents; income-based.",
+    "fees": "Sliding scale",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 89,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-005",
+    "name": "Loaves & Fishes",
+    "slug": "loaves-and-fishes",
+    "category": [
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Emergency Food",
+      "Food Pantry"
+    ],
+    "description": "Loaves & Fishes operates a network of emergency food pantries across Charlotte, providing a week's worth of groceries to families in crisis.",
+    "longDescription": "Loaves & Fishes works with partner agencies to distribute food to individuals and families facing food insecurity. Clients receive nutritionally balanced groceries to last several days. We also offer nutrition education and referrals to other community resources.",
+    "address": {
+      "street": "648 Griffith Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28217",
+      "coordinates": {
+        "lat": 35.182,
+        "lng": -80.882
+      }
+    },
+    "contact": {
+      "phone": "(704) 523-4333",
+      "email": "info@loavesandfishes.org",
+      "website": "https://www.loavesandfishes.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 2:00 PM",
+      "tuesday": "9:00 AM - 2:00 PM",
+      "wednesday": "9:00 AM - 2:00 PM",
+      "thursday": "9:00 AM - 2:00 PM",
+      "friday": "9:00 AM - 2:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Emergency Food Pantry",
+      "Nutrition Education",
+      "Partner Agency Network"
+    ],
+    "targetAudience": [
+      "Families",
+      "Individuals in crisis"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Residents of service area; referral or self-referral.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 67,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-006",
+    "name": "Urban Ministry Center",
+    "slug": "urban-ministry-center",
+    "category": [
+      "Housing & Shelter",
+      "Crisis Support"
+    ],
+    "subcategories": [
+      "Day Shelter",
+      "Homeless Services",
+      "Mental Health"
+    ],
+    "description": "Urban Ministry Center provides day shelter, meals, and supportive services for people experiencing homelessness in Charlotte.",
+    "longDescription": "We offer a safe place during the day, hot meals, mail service, and connections to housing, healthcare, and employment. Our Room in the Inn program provides overnight shelter through faith communities. We work to end homelessness through housing-first approaches.",
+    "address": {
+      "street": "945 North College Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28206",
+      "coordinates": {
+        "lat": 35.234,
+        "lng": -80.821
+      }
+    },
+    "contact": {
+      "phone": "(704) 347-0278",
+      "email": "info@urbanministrycenter.org",
+      "website": "https://www.urbanministrycenter.org"
+    },
+    "hours": {
+      "monday": "7:00 AM - 4:00 PM",
+      "tuesday": "7:00 AM - 4:00 PM",
+      "wednesday": "7:00 AM - 4:00 PM",
+      "thursday": "7:00 AM - 4:00 PM",
+      "friday": "7:00 AM - 4:00 PM",
+      "saturday": "8:00 AM - 12:00 PM",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Day Shelter",
+      "Meals",
+      "Mail Service",
+      "Room in the Inn",
+      "Housing Assistance",
+      "Mental Health Support"
+    ],
+    "targetAudience": [
+      "People experiencing homelessness"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to all experiencing homelessness.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.5,
+    "reviewCount": 54,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-007",
+    "name": "Communities In Schools of Charlotte-Mecklenburg",
+    "slug": "communities-in-schools",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "Dropout Prevention",
+      "Student Support",
+      "School-Based"
+    ],
+    "description": "Communities In Schools places site coordinators in schools to connect students and families to resources that help them stay in school and succeed.",
+    "longDescription": "Our site coordinators work inside schools to identify needs and connect students to academic support, basic needs, and enrichment. We partner with schools to reduce dropout rates and increase graduation. Services are tailored to each school community.",
+    "address": {
+      "street": "601 E. 5th Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.221,
+        "lng": -80.839
+      }
+    },
+    "contact": {
+      "phone": "(704) 335-0601",
+      "email": "info@cischarlotte.org",
+      "website": "https://www.cischarlotte.org"
+    },
+    "hours": {
+      "monday": "8:30 AM - 5:00 PM",
+      "tuesday": "8:30 AM - 5:00 PM",
+      "wednesday": "8:30 AM - 5:00 PM",
+      "thursday": "8:30 AM - 5:00 PM",
+      "friday": "8:30 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "School-Based Coordinators",
+      "Academic Support",
+      "Basic Needs",
+      "Family Engagement",
+      "Mentoring"
+    ],
+    "targetAudience": [
+      "Students",
+      "Families",
+      "Schools"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Students in partner schools.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 78,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-008",
+    "name": "Goodwill Industries of the Southern Piedmont",
+    "slug": "goodwill-southern-piedmont",
+    "category": [
+      "Employment & Training"
+    ],
+    "subcategories": [
+      "Job Training",
+      "Career Centers",
+      "Workforce Development"
+    ],
+    "description": "Goodwill Career Centers offer free job readiness, training, and placement services to help individuals find and keep employment.",
+    "longDescription": "We provide resume help, interview preparation, skills training, and job placement. Our career centers are open to anyone seeking employment. Donations to our stores fund our mission and create jobs in the community.",
+    "address": {
+      "street": "5301 Wilkinson Boulevard",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28208",
+      "coordinates": {
+        "lat": 35.224,
+        "lng": -80.912
+      }
+    },
+    "contact": {
+      "phone": "(704) 332-2961",
+      "email": "info@goodwillsp.org",
+      "website": "https://www.goodwillsp.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Career Counseling",
+      "Job Placement",
+      "Skills Training",
+      "Resume Assistance",
+      "Interview Prep"
+    ],
+    "targetAudience": [
+      "Job seekers",
+      "Career changers"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.5,
+    "reviewCount": 112,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-009",
+    "name": "Legal Aid of North Carolina - Charlotte",
+    "slug": "legal-aid-nc-charlotte",
+    "category": [
+      "Legal Services"
+    ],
+    "subcategories": [
+      "Civil Legal Aid",
+      "Housing",
+      "Family Law"
+    ],
+    "description": "Legal Aid of NC provides free civil legal services to low-income residents, including housing, family law, and public benefits.",
+    "longDescription": "Our attorneys and staff help with evictions, domestic violence protective orders, public benefits appeals, and other civil legal matters. We do not handle criminal cases. Income guidelines apply.",
+    "address": {
+      "street": "1430 Elizabeth Avenue",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28204",
+      "coordinates": {
+        "lat": 35.214,
+        "lng": -80.801
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-8458",
+      "email": "charlotte@legalaidnc.org",
+      "website": "https://www.legalaidnc.org"
+    },
+    "hours": {
+      "monday": "8:30 AM - 5:00 PM",
+      "tuesday": "8:30 AM - 5:00 PM",
+      "wednesday": "8:30 AM - 5:00 PM",
+      "thursday": "8:30 AM - 5:00 PM",
+      "friday": "8:30 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Housing",
+      "Family Law",
+      "Public Benefits",
+      "Consumer",
+      "Elder Law"
+    ],
+    "targetAudience": [
+      "Low-income residents"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Spanish Language Services",
+      "Free Services"
+    ],
+    "eligibility": "Income at or below 125% of federal poverty guidelines.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 45,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-010",
+    "name": "Mental Health America of Central Carolinas",
+    "slug": "mha-central-carolinas",
+    "category": [
+      "Mental Health"
+    ],
+    "subcategories": [
+      "Advocacy",
+      "Support Groups",
+      "Education"
+    ],
+    "description": "Mental Health America promotes mental wellness through advocacy, support groups, and community education in the Charlotte region.",
+    "longDescription": "We offer peer support, educational programs, and referrals to mental health services. Our goal is to reduce stigma and ensure everyone has access to mental health resources. We do not provide clinical treatment but connect people to providers.",
+    "address": {
+      "street": "4530 Park Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28209",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 365-3450",
+      "email": "info@mhacentralcarolinas.org",
+      "website": "https://www.mhacentralcarolinas.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Support Groups",
+      "Mental Health Education",
+      "Referrals",
+      "Advocacy"
+    ],
+    "targetAudience": [
+      "Individuals with mental health concerns",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Virtual Services Available"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free / low cost",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 33,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-011",
+    "name": "Families Forward Charlotte",
+    "slug": "families-forward-charlotte",
+    "category": [
+      "Family Services"
+    ],
+    "subcategories": [
+      "Family Support",
+      "Parenting",
+      "Child Development"
+    ],
+    "description": "Families Forward Charlotte strengthens families through parenting education, early childhood support, and family resource programs.",
+    "longDescription": "We offer evidence-based parenting programs, home visiting, and family resource centers. Our focus is on child development and family stability. Services are free or low-cost for qualifying families.",
+    "address": {
+      "street": "601 E. 5th Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.221,
+        "lng": -80.838
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-6660",
+      "email": "info@familiesforwardclt.org",
+      "website": "https://www.familiesforwardclt.org"
+    },
+    "hours": {
+      "monday": "8:30 AM - 5:00 PM",
+      "tuesday": "8:30 AM - 5:00 PM",
+      "wednesday": "8:30 AM - 5:00 PM",
+      "thursday": "8:30 AM - 5:00 PM",
+      "friday": "8:30 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Parenting Education",
+      "Home Visiting",
+      "Family Resource Center",
+      "Early Childhood Support"
+    ],
+    "targetAudience": [
+      "Families",
+      "Parents",
+      "Young children"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Spanish Language Services",
+      "Free Services"
+    ],
+    "eligibility": "Families with young children; some programs have income guidelines.",
+    "fees": "Free / sliding scale",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 56,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-012",
+    "name": "United Way of Central Carolinas",
+    "slug": "united-way-central-carolinas",
+    "category": [
+      "Community Development"
+    ],
+    "subcategories": [
+      "211",
+      "Community Impact",
+      "Volunteer"
+    ],
+    "description": "United Way funds and coordinates community programs and operates 211, the free 24/7 helpline for health and human services.",
+    "longDescription": "United Way invests in education, financial stability, and health across the region. Call 211 for help finding resources. We also connect volunteers to opportunities and run annual campaigns to support nonprofits.",
+    "address": {
+      "street": "301 S. Brevard Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.225,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 371-6300",
+      "email": "info@uwcentralcarolinas.org",
+      "website": "https://www.uwcentralcarolinas.org"
+    },
+    "hours": {
+      "monday": "8:30 AM - 5:00 PM",
+      "tuesday": "8:30 AM - 5:00 PM",
+      "wednesday": "8:30 AM - 5:00 PM",
+      "thursday": "8:30 AM - 5:00 PM",
+      "friday": "8:30 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "211 Helpline",
+      "Community Funding",
+      "Volunteer Connection",
+      "Resource Referral"
+    ],
+    "targetAudience": [
+      "General public",
+      "Nonprofits",
+      "Volunteers"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services",
+      "Virtual Services Available"
+    ],
+    "eligibility": "211 is open to all. Other programs vary.",
+    "fees": "Free (211 and referral)",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 124,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-15",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-013",
+    "name": "MedAssist of Mecklenburg",
+    "slug": "medassist-mecklenburg",
+    "category": [
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "Free Medications",
+      "Prescription Assistance",
+      "Uninsured"
+    ],
+    "description": "MedAssist provides free prescription medications to uninsured, low-income residents of Mecklenburg County.",
+    "longDescription": "MedAssist partners with pharmaceutical companies and pharmacies to provide free medications to qualifying residents. We help bridge the gap for those who cannot afford their prescriptions.",
+    "address": {
+      "street": "1100 Harding Place",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28204",
+      "coordinates": {
+        "lat": 35.201,
+        "lng": -80.812
+      }
+    },
+    "contact": {
+      "phone": "(704) 536-1790",
+      "email": "info@medassist.org",
+      "website": "https://www.medassist.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 4:00 PM",
+      "tuesday": "9:00 AM - 4:00 PM",
+      "wednesday": "9:00 AM - 4:00 PM",
+      "thursday": "9:00 AM - 4:00 PM",
+      "friday": "9:00 AM - 4:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Free Prescription Medications",
+      "Patient Assistance Programs",
+      "Pharmacy Referrals"
+    ],
+    "targetAudience": [
+      "Uninsured",
+      "Low-income"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Mecklenburg County residents; income guidelines.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 92,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-014",
+    "name": "NAMI Charlotte",
+    "slug": "nami-charlotte",
+    "category": [
+      "Mental Health"
+    ],
+    "subcategories": [
+      "Support Groups",
+      "Education",
+      "Advocacy"
+    ],
+    "description": "NAMI Charlotte offers free support groups, education programs, and advocacy for individuals and families affected by mental illness.",
+    "longDescription": "NAMI provides peer-led support groups, Family-to-Family and other educational programs, and works to reduce stigma. All programs are free. We do not provide clinical treatment but connect people to resources.",
+    "address": {
+      "street": "4530 Park Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28209",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 333-8216",
+      "email": "info@namicharlotte.org",
+      "website": "https://www.namicharlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Support Groups",
+      "Family-to-Family",
+      "Education",
+      "Helpline"
+    ],
+    "targetAudience": [
+      "Individuals with mental illness",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services",
+      "Virtual Services Available"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 78,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-015",
+    "name": "Salvation Army Center of Hope",
+    "slug": "salvation-army-center-of-hope",
+    "category": [
+      "Housing & Shelter",
+      "Crisis Support"
+    ],
+    "subcategories": [
+      "Emergency Shelter",
+      "Women and Children",
+      "Meals"
+    ],
+    "description": "The Salvation Army Center of Hope provides emergency shelter, meals, and supportive services for women and children experiencing homelessness.",
+    "longDescription": "Center of Hope offers safe shelter, three meals daily, case management, and connections to housing and employment. We serve women and children 24/7.",
+    "address": {
+      "street": "534 Spratt Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28206",
+      "coordinates": {
+        "lat": 35.243,
+        "lng": -80.818
+      }
+    },
+    "contact": {
+      "phone": "(704) 348-2560",
+      "email": "",
+      "website": "https://www.salvationarmycarolinas.org"
+    },
+    "hours": {
+      "monday": "24 hours",
+      "tuesday": "24 hours",
+      "wednesday": "24 hours",
+      "thursday": "24 hours",
+      "friday": "24 hours",
+      "saturday": "24 hours",
+      "sunday": "24 hours"
+    },
+    "services": [
+      "Emergency Shelter",
+      "Meals",
+      "Case Management",
+      "Child Care"
+    ],
+    "targetAudience": [
+      "Women",
+      "Children",
+      "Homeless"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Women and children experiencing homelessness.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 64,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-016",
+    "name": "Charlotte Mecklenburg Library",
+    "slug": "charlotte-mecklenburg-library",
+    "category": [
+      "Education & Youth",
+      "Community Development"
+    ],
+    "subcategories": [
+      "Literacy",
+      "Job Resources",
+      "Free Programs"
+    ],
+    "description": "Charlotte Mecklenburg Library offers free access to books, computers, job search help, literacy programs, and community events across 20 branches.",
+    "longDescription": "The library provides free Wi-Fi, computer access, job and career resources, storytimes, and educational programs for all ages. Many branches offer meeting rooms and technology classes.",
+    "address": {
+      "street": "310 N. Tryon Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.839
+      }
+    },
+    "contact": {
+      "phone": "(704) 416-0100",
+      "email": "",
+      "website": "https://www.cmlibrary.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 8:00 PM",
+      "tuesday": "9:00 AM - 8:00 PM",
+      "wednesday": "9:00 AM - 8:00 PM",
+      "thursday": "9:00 AM - 8:00 PM",
+      "friday": "9:00 AM - 6:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "1:00 PM - 5:00 PM"
+    },
+    "services": [
+      "Free Library Access",
+      "Computers and Wi-Fi",
+      "Job Search Help",
+      "Literacy",
+      "Programs for All Ages"
+    ],
+    "targetAudience": [
+      "General public",
+      "All ages"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services",
+      "Spanish Language Services"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.9,
+    "reviewCount": 312,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-017",
+    "name": "Central Piedmont Community College Workforce Development",
+    "slug": "cpcc-workforce",
+    "category": [
+      "Employment & Training"
+    ],
+    "subcategories": [
+      "Job Training",
+      "Certifications",
+      "Career Services"
+    ],
+    "description": "CPCC offers affordable job training, certifications, and career services to help adults gain skills and find employment.",
+    "longDescription": "CPCC Workforce Development provides short-term training in healthcare, IT, construction, and more. Financial aid and scholarships available. Career counselors help with resumes and job placement.",
+    "address": {
+      "street": "1201 Elizabeth Avenue",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28204",
+      "coordinates": {
+        "lat": 35.213,
+        "lng": -80.801
+      }
+    },
+    "contact": {
+      "phone": "(704) 330-2722",
+      "email": "workforce@cpcc.edu",
+      "website": "https://www.cpcc.edu/workforce"
+    },
+    "hours": {
+      "monday": "8:00 AM - 5:00 PM",
+      "tuesday": "8:00 AM - 5:00 PM",
+      "wednesday": "8:00 AM - 5:00 PM",
+      "thursday": "8:00 AM - 5:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Job Training",
+      "Certifications",
+      "Career Counseling",
+      "Financial Aid"
+    ],
+    "targetAudience": [
+      "Adults",
+      "Job seekers"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Open to all; financial aid for qualifying students.",
+    "fees": "Low cost / financial aid",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 156,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-018",
+    "name": "Safe Alliance",
+    "slug": "safe-alliance",
+    "category": [
+      "Crisis Support",
+      "Family Services"
+    ],
+    "subcategories": [
+      "Domestic Violence",
+      "Sexual Assault",
+      "Crisis Line"
+    ],
+    "description": "Safe Alliance provides crisis intervention, shelter, and support for survivors of domestic violence and sexual assault in the Charlotte region.",
+    "longDescription": "We offer a 24/7 crisis line, emergency shelter, counseling, legal advocacy, and support groups. All services are confidential and free.",
+    "address": {
+      "street": "601 E. 5th Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.221,
+        "lng": -80.838
+      }
+    },
+    "contact": {
+      "phone": "(704) 332-9034",
+      "email": "info@safealliance.org",
+      "website": "https://www.safealliance.org"
+    },
+    "hours": {
+      "monday": "24 hours",
+      "tuesday": "24 hours",
+      "wednesday": "24 hours",
+      "thursday": "24 hours",
+      "friday": "24 hours",
+      "saturday": "24 hours",
+      "sunday": "24 hours"
+    },
+    "services": [
+      "24/7 Crisis Line",
+      "Emergency Shelter",
+      "Counseling",
+      "Legal Advocacy"
+    ],
+    "targetAudience": [
+      "Survivors of domestic violence",
+      "Survivors of sexual assault"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services",
+      "Spanish Language Services"
+    ],
+    "eligibility": "Open to survivors; confidential.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-019",
+    "name": "Mecklenburg County Department of Social Services",
+    "slug": "mecklenburg-dss",
+    "category": [
+      "Housing & Shelter",
+      "Family Services"
+    ],
+    "subcategories": [
+      "SNAP",
+      "Medicaid",
+      "Child Care",
+      "Energy Assistance"
+    ],
+    "description": "Mecklenburg DSS administers SNAP, Medicaid, child care assistance, energy assistance, and other public benefits for county residents.",
+    "longDescription": "DSS determines eligibility for food stamps (SNAP), Medicaid, child care subsidies, and emergency assistance. Apply online or in person.",
+    "address": {
+      "street": "301 Billingsley Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28211",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.831
+      }
+    },
+    "contact": {
+      "phone": "(704) 336-3000",
+      "email": "",
+      "website": "https://www.mecknc.gov/dss"
+    },
+    "hours": {
+      "monday": "8:00 AM - 5:00 PM",
+      "tuesday": "8:00 AM - 5:00 PM",
+      "wednesday": "8:00 AM - 5:00 PM",
+      "thursday": "8:00 AM - 5:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "SNAP",
+      "Medicaid",
+      "Child Care Assistance",
+      "Energy Assistance",
+      "Work First"
+    ],
+    "targetAudience": [
+      "Low-income residents",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Spanish Language Services"
+    ],
+    "eligibility": "Income and other guidelines per program.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.2,
+    "reviewCount": 203,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-020",
+    "name": "YMCA of Greater Charlotte",
+    "slug": "ymca-greater-charlotte",
+    "category": [
+      "Youth Programs",
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "Youth Programs",
+      "Fitness",
+      "Child Care",
+      "Camp"
+    ],
+    "description": "The YMCA offers youth programs, fitness, child care, summer camp, and financial assistance for memberships and programs.",
+    "longDescription": "We provide after-school programs, sports, swim lessons, summer camp, and adult fitness. Financial assistance is available so no one is turned away.",
+    "address": {
+      "street": "400 E. Morehead Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.218,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 716-4400",
+      "email": "",
+      "website": "https://www.ymcacharlotte.org"
+    },
+    "hours": {
+      "monday": "Varies by branch",
+      "tuesday": "Varies by branch",
+      "wednesday": "Varies by branch",
+      "thursday": "Varies by branch",
+      "friday": "Varies by branch",
+      "saturday": "Varies by branch",
+      "sunday": "Varies by branch"
+    },
+    "services": [
+      "Youth Programs",
+      "Fitness",
+      "Child Care",
+      "Camp",
+      "Financial Assistance"
+    ],
+    "targetAudience": [
+      "Families",
+      "Youth",
+      "Adults"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Open to all; financial assistance for qualifying families.",
+    "fees": "Membership / sliding scale",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 287,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-021",
+    "name": "Foundation For The Carolinas",
+    "slug": "foundation-for-the-carolinas",
+    "category": [
+      "Community Development"
+    ],
+    "subcategories": [
+      "Philanthropy",
+      "Grants",
+      "Community Impact"
+    ],
+    "description": "Foundation For The Carolinas supports nonprofits and community initiatives through grants, donor services, and regional partnerships.",
+    "longDescription": "FFTC manages charitable funds, awards grants, and works with donors and nonprofits to strengthen the Charlotte region. We do not provide direct services to individuals but fund many organizations that do.",
+    "address": {
+      "street": "220 N. Tryon Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.228,
+        "lng": -80.842
+      }
+    },
+    "contact": {
+      "phone": "(704) 973-4500",
+      "email": "info@fftc.org",
+      "website": "https://www.fftc.org"
+    },
+    "hours": {
+      "monday": "8:30 AM - 5:00 PM",
+      "tuesday": "8:30 AM - 5:00 PM",
+      "wednesday": "8:30 AM - 5:00 PM",
+      "thursday": "8:30 AM - 5:00 PM",
+      "friday": "8:30 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Grantmaking",
+      "Donor Services",
+      "Community Initiatives"
+    ],
+    "targetAudience": [
+      "Nonprofits",
+      "Donors"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "eligibility": "Varies by program.",
+    "fees": "N/A",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 34,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-022",
+    "name": "SHARE Charlotte",
+    "slug": "share-charlotte",
+    "category": [
+      "Community Development"
+    ],
+    "subcategories": [
+      "Nonprofit Directory",
+      "Giving",
+      "Volunteer"
+    ],
+    "description": "SHARE Charlotte connects people to local nonprofits through an online directory, giving campaigns, and volunteer opportunities.",
+    "longDescription": "SHARE Charlotte maintains a directory of 800+ Charlotte-area nonprofits. We run Giving Tuesday and other campaigns and help people find ways to give time and money.",
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "",
+      "email": "info@sharecharlotte.org",
+      "website": "https://www.sharecharlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Nonprofit Directory",
+      "Giving Campaigns",
+      "Volunteer Matching"
+    ],
+    "targetAudience": [
+      "Donors",
+      "Volunteers",
+      "General public"
+    ],
+    "accessibility": [
+      "Virtual Services Available"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 56,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-023",
+    "name": "Charlotte Center for Legal Advocacy",
+    "slug": "charlotte-legal-advocacy",
+    "category": [
+      "Legal Services"
+    ],
+    "subcategories": [
+      "Immigration",
+      "Consumer",
+      "Public Benefits"
+    ],
+    "description": "Charlotte Center for Legal Advocacy provides free legal help in immigration, consumer, housing, and public benefits to low-income residents.",
+    "longDescription": "Our attorneys and staff help with immigration matters, consumer debt, evictions, and benefits appeals. We do not handle criminal cases. Income and other eligibility rules apply.",
+    "address": {
+      "street": "5535 Albemarle Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28212",
+      "coordinates": {
+        "lat": 35.198,
+        "lng": -80.742
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-1600",
+      "email": "info@charlottelegaladvocacy.org",
+      "website": "https://www.charlottelegaladvocacy.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Immigration",
+      "Consumer",
+      "Housing",
+      "Public Benefits"
+    ],
+    "targetAudience": [
+      "Low-income residents"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Spanish Language Services",
+      "Free Services"
+    ],
+    "eligibility": "Income guidelines.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 67,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-024",
+    "name": "HopeWay",
+    "slug": "hopeway",
+    "category": [
+      "Mental Health"
+    ],
+    "subcategories": [
+      "Psychiatric Care",
+      "Residential",
+      "Outpatient"
+    ],
+    "description": "HopeWay provides psychiatric care, residential treatment, and outpatient mental health services for adults.",
+    "longDescription": "HopeWay offers intensive residential and day programs as well as outpatient services. We treat depression, anxiety, and other mental health conditions. Insurance and financial assistance available.",
+    "address": {
+      "street": "1717 Sharon Road West",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28210",
+      "coordinates": {
+        "lat": 35.158,
+        "lng": -80.858
+      }
+    },
+    "contact": {
+      "phone": "(704) 372-8800",
+      "email": "info@hopeway.org",
+      "website": "https://www.hopeway.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 5:00 PM",
+      "tuesday": "8:00 AM - 5:00 PM",
+      "wednesday": "8:00 AM - 5:00 PM",
+      "thursday": "8:00 AM - 5:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Psychiatric Care",
+      "Residential Treatment",
+      "Outpatient",
+      "Family Support"
+    ],
+    "targetAudience": [
+      "Adults with mental illness"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Clinical assessment; insurance or self-pay.",
+    "fees": "Insurance / sliding scale",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 42,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-025",
+    "name": "Meals on Wheels Charlotte",
+    "slug": "meals-on-wheels-charlotte",
+    "category": [
+      "Senior Services",
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Home-Delivered Meals",
+      "Seniors",
+      "Nutrition"
+    ],
+    "description": "Meals on Wheels delivers nutritious meals to homebound seniors in the Charlotte area, along with wellness checks.",
+    "longDescription": "We deliver hot meals and frozen options to seniors who cannot easily leave home. Volunteers also provide a friendly visit and safety check. Sliding scale fees; no one turned away.",
+    "address": {
+      "street": "1401 East Boulevard",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28203",
+      "coordinates": {
+        "lat": 35.202,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 333-9009",
+      "email": "info@mowcharlotte.org",
+      "website": "https://www.mowcharlotte.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 2:00 PM",
+      "tuesday": "8:00 AM - 2:00 PM",
+      "wednesday": "8:00 AM - 2:00 PM",
+      "thursday": "8:00 AM - 2:00 PM",
+      "friday": "8:00 AM - 2:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Home-Delivered Meals",
+      "Wellness Checks",
+      "Volunteer Opportunities"
+    ],
+    "targetAudience": [
+      "Seniors",
+      "Homebound"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Age 60+; homebound or limited mobility.",
+    "fees": "Sliding scale",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 98,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-026",
+    "name": "Boys & Girls Clubs of Central Carolina",
+    "slug": "boys-girls-clubs-charlotte",
+    "category": [
+      "Youth Programs"
+    ],
+    "subcategories": [
+      "After-School",
+      "Summer Program",
+      "Youth Development"
+    ],
+    "description": "Boys & Girls Clubs provide after-school and summer programs for youth in a safe, positive environment.",
+    "longDescription": "We offer homework help, sports, arts, and life skills in our clubhouses. Programs are affordable with scholarships available. We serve youth ages 6-18.",
+    "address": {
+      "street": "901 Baxter Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.228,
+        "lng": -80.858
+      }
+    },
+    "contact": {
+      "phone": "(704) 716-2600",
+      "email": "info@bgccarolinas.org",
+      "website": "https://www.bgccarolinas.org"
+    },
+    "hours": {
+      "monday": "2:30 PM - 7:00 PM",
+      "tuesday": "2:30 PM - 7:00 PM",
+      "wednesday": "2:30 PM - 7:00 PM",
+      "thursday": "2:30 PM - 7:00 PM",
+      "friday": "2:30 PM - 7:00 PM",
+      "saturday": "Varies",
+      "sunday": "Closed"
+    },
+    "services": [
+      "After-School",
+      "Summer Camp",
+      "Sports",
+      "Arts",
+      "Homework Help"
+    ],
+    "targetAudience": [
+      "Youth 6-18"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Membership; scholarships available.",
+    "fees": "Low cost / scholarships",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 134,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-027",
+    "name": "Thompson Child & Family Focus",
+    "slug": "thompson-child-family",
+    "category": [
+      "Family Services",
+      "Mental Health"
+    ],
+    "subcategories": [
+      "Foster Care",
+      "Mental Health",
+      "Family Preservation"
+    ],
+    "description": "Thompson provides mental health services, foster care, and family preservation programs for children and families.",
+    "longDescription": "We offer outpatient therapy, intensive in-home services, foster care, and adoption support. Our goal is to strengthen families and help children thrive.",
+    "address": {
+      "street": "6800 Saint Peters Lane",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28270",
+      "coordinates": {
+        "lat": 35.142,
+        "lng": -80.758
+      }
+    },
+    "contact": {
+      "phone": "(704) 536-6667",
+      "email": "info@thompsoncff.org",
+      "website": "https://www.thompsoncff.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 6:00 PM",
+      "tuesday": "8:00 AM - 6:00 PM",
+      "wednesday": "8:00 AM - 6:00 PM",
+      "thursday": "8:00 AM - 6:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Outpatient Therapy",
+      "Foster Care",
+      "Family Preservation",
+      "Adoption"
+    ],
+    "targetAudience": [
+      "Children",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Varies by program.",
+    "fees": "Insurance / sliding scale",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 58,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-028",
+    "name": "Crisis Line (988 / NAMI)",
+    "slug": "crisis-line-988",
+    "category": [
+      "Crisis Support",
+      "Mental Health"
+    ],
+    "subcategories": [
+      "24/7 Helpline",
+      "Suicide Prevention",
+      "Crisis"
+    ],
+    "description": "24/7 crisis and suicide prevention helpline. Call or text 988 for free, confidential support.",
+    "longDescription": "The 988 Suicide & Crisis Lifeline provides 24/7 support for people in distress. NAMI and other partners offer additional crisis resources in the Charlotte area.",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "NC",
+      "zip": "",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "988",
+      "email": "",
+      "website": "https://988lifeline.org"
+    },
+    "hours": {
+      "monday": "24 hours",
+      "tuesday": "24 hours",
+      "wednesday": "24 hours",
+      "thursday": "24 hours",
+      "friday": "24 hours",
+      "saturday": "24 hours",
+      "sunday": "24 hours"
+    },
+    "services": [
+      "24/7 Crisis Line",
+      "Suicide Prevention",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Anyone in crisis"
+    ],
+    "accessibility": [
+      "Free Services",
+      "Virtual Services Available"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 5,
+    "reviewCount": 0,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-029",
+    "name": "211 Information & Referral",
+    "slug": "211-info-referral",
+    "category": [
+      "Community Development",
+      "Crisis Support"
+    ],
+    "subcategories": [
+      "Helpline",
+      "Referral",
+      "24/7"
+    ],
+    "description": "211 is the free 24/7 helpline for health and human services. Call for help finding food, housing, health care, and more.",
+    "longDescription": "United Way and partners operate 211 across North Carolina. Specialists help callers find local resources for basic needs, crisis, and ongoing support.",
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "211",
+      "email": "",
+      "website": "https://www.nc211.org"
+    },
+    "hours": {
+      "monday": "24 hours",
+      "tuesday": "24 hours",
+      "wednesday": "24 hours",
+      "thursday": "24 hours",
+      "friday": "24 hours",
+      "saturday": "24 hours",
+      "sunday": "24 hours"
+    },
+    "services": [
+      "24/7 Helpline",
+      "Resource Referral",
+      "Crisis Support"
+    ],
+    "targetAudience": [
+      "General public"
+    ],
+    "accessibility": [
+      "Free Services",
+      "Spanish Language Services"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 5,
+    "reviewCount": 0,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-030",
+    "name": "Alexander Youth Network",
+    "slug": "alexander-youth-network",
+    "category": [
+      "Mental Health",
+      "Youth Programs"
+    ],
+    "subcategories": [
+      "Child Mental Health",
+      "Residential",
+      "Outpatient"
+    ],
+    "description": "Alexander Youth Network provides mental health treatment for children and adolescents, including residential and outpatient services.",
+    "longDescription": "We offer psychiatric care, therapy, and residential treatment for children with serious emotional and behavioral needs. Insurance and Medicaid accepted.",
+    "address": {
+      "street": "6220 Old Pineville Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28217",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.882
+      }
+    },
+    "contact": {
+      "phone": "(704) 527-9910",
+      "email": "info@alexanderyouthnetwork.org",
+      "website": "https://www.alexanderyouthnetwork.org"
+    },
+    "hours": {
+      "monday": "24 hours",
+      "tuesday": "24 hours",
+      "wednesday": "24 hours",
+      "thursday": "24 hours",
+      "friday": "24 hours",
+      "saturday": "24 hours",
+      "sunday": "24 hours"
+    },
+    "services": [
+      "Residential Treatment",
+      "Outpatient",
+      "Psychiatric Care",
+      "Family Therapy"
+    ],
+    "targetAudience": [
+      "Children",
+      "Adolescents",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "eligibility": "Clinical assessment; insurance or Medicaid.",
+    "fees": "Insurance / Medicaid",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.5,
+    "reviewCount": 38,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-031",
+    "name": "Community Table",
+    "slug": "community-table",
+    "category": [
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Meals",
+      "Community Kitchen",
+      "Hunger Relief"
+    ],
+    "description": "Community Table serves free meals and operates a community kitchen to address food insecurity in the Charlotte area.",
+    "longDescription": "We provide hot meals and groceries in a welcoming setting. Volunteers and partners help us serve hundreds of meals each week.",
+    "address": {
+      "street": "2129 Tuckaseegee Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28208",
+      "coordinates": {
+        "lat": 35.238,
+        "lng": -80.901
+      }
+    },
+    "contact": {
+      "phone": "(704) 392-2566",
+      "email": "info@communitytable.org",
+      "website": "https://www.communitytable.org"
+    },
+    "hours": {
+      "monday": "11:00 AM - 1:00 PM",
+      "tuesday": "11:00 AM - 1:00 PM",
+      "wednesday": "11:00 AM - 1:00 PM",
+      "thursday": "11:00 AM - 1:00 PM",
+      "friday": "11:00 AM - 1:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Free Meals",
+      "Community Kitchen",
+      "Food Pantry"
+    ],
+    "targetAudience": [
+      "Families",
+      "Individuals in need"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to all in need.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 45,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-032",
+    "name": "Urban League of Central Carolinas",
+    "slug": "urban-league-central-carolinas",
+    "category": [
+      "Employment & Training",
+      "Community Development"
+    ],
+    "subcategories": [
+      "Job Training",
+      "Entrepreneurship",
+      "Workforce"
+    ],
+    "description": "The Urban League provides job training, entrepreneurship programs, and workforce development for underserved communities.",
+    "longDescription": "We offer career readiness, GED prep, small business support, and youth programs. Our goal is economic empowerment and equity.",
+    "address": {
+      "street": "740 West Trade Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.231,
+        "lng": -80.858
+      }
+    },
+    "contact": {
+      "phone": "(704) 373-2256",
+      "email": "info@ulcc.org",
+      "website": "https://www.ulcc.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Job Training",
+      "Career Services",
+      "Entrepreneurship",
+      "GED Prep"
+    ],
+    "targetAudience": [
+      "Adults",
+      "Youth",
+      "Minorities"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to all; some programs have guidelines.",
+    "fees": "Free / low cost",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 72,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-033",
+    "name": "Council on Aging",
+    "slug": "council-on-aging",
+    "category": [
+      "Senior Services"
+    ],
+    "subcategories": [
+      "Senior Centers",
+      "Transportation",
+      "Information"
+    ],
+    "description": "Council on Aging supports seniors through information, referral, and programs that promote independence and wellness.",
+    "longDescription": "We help seniors and families navigate benefits, long-term care, and community resources. We also promote senior centers and volunteer opportunities.",
+    "address": {
+      "street": "1401 East Boulevard",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28203",
+      "coordinates": {
+        "lat": 35.202,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 333-9697",
+      "email": "info@coacharlotte.org",
+      "website": "https://www.coacharlotte.org"
+    },
+    "hours": {
+      "monday": "8:30 AM - 5:00 PM",
+      "tuesday": "8:30 AM - 5:00 PM",
+      "wednesday": "8:30 AM - 5:00 PM",
+      "thursday": "8:30 AM - 5:00 PM",
+      "friday": "8:30 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Information & Referral",
+      "Senior Programs",
+      "Advocacy"
+    ],
+    "targetAudience": [
+      "Seniors",
+      "Caregivers"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to seniors and caregivers.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.5,
+    "reviewCount": 41,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-034",
+    "name": "Project LIFT",
+    "slug": "project-lift",
+    "category": [
+      "Education & Youth",
+      "Youth Programs"
+    ],
+    "subcategories": [
+      "After-School",
+      "Mentoring",
+      "College Readiness"
+    ],
+    "description": "Project LIFT works with students and families in West Charlotte to improve educational outcomes through after-school and family programs.",
+    "longDescription": "We provide after-school programs, mentoring, college readiness, and family engagement in partner schools. Our focus is closing opportunity gaps.",
+    "address": {
+      "street": "500 West Trade Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.232,
+        "lng": -80.858
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-1960",
+      "email": "info@projectlift.org",
+      "website": "https://www.projectlift.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 6:00 PM",
+      "tuesday": "9:00 AM - 6:00 PM",
+      "wednesday": "9:00 AM - 6:00 PM",
+      "thursday": "9:00 AM - 6:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "After-School",
+      "Mentoring",
+      "College Readiness",
+      "Family Engagement"
+    ],
+    "targetAudience": [
+      "Students",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Students in partner schools.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 36,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-035",
+    "name": "Ronald McDonald House of Charlotte",
+    "slug": "ronald-mcdonald-house-charlotte",
+    "category": [
+      "Family Services",
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "Family Housing",
+      "Hospital Support",
+      "Sick Children"
+    ],
+    "description": "Ronald McDonald House provides a home away from home for families of children receiving treatment at area hospitals.",
+    "longDescription": "We offer free lodging, meals, and support to families so they can stay close to their child during medical treatment.",
+    "address": {
+      "street": "1613 East Morehead Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28207",
+      "coordinates": {
+        "lat": 35.208,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-7171",
+      "email": "info@rmhcharlotte.org",
+      "website": "https://www.rmhcharlotte.org"
+    },
+    "hours": {
+      "monday": "24 hours",
+      "tuesday": "24 hours",
+      "wednesday": "24 hours",
+      "thursday": "24 hours",
+      "friday": "24 hours",
+      "saturday": "24 hours",
+      "sunday": "24 hours"
+    },
+    "services": [
+      "Family Lodging",
+      "Meals",
+      "Support"
+    ],
+    "targetAudience": [
+      "Families of hospitalized children"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Families of children in treatment at partner hospitals.",
+    "fees": "Free (donations welcome)",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.9,
+    "reviewCount": 124,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-036",
+    "name": "Habitat for Humanity of the Charlotte Region",
+    "slug": "habitat-charlotte",
+    "category": [
+      "Housing & Shelter",
+      "Community Development"
+    ],
+    "subcategories": [
+      "Affordable Housing",
+      "Homeownership",
+      "Volunteer"
+    ],
+    "description": "Habitat for Humanity builds and repairs homes with partner families and volunteers to create affordable homeownership.",
+    "longDescription": "We build new homes and perform critical repairs. Partner families contribute sweat equity and purchase homes at an affordable mortgage. Volunteer opportunities available.",
+    "address": {
+      "street": "3815 Latrobe Drive",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28211",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-2054",
+      "email": "info@habitatcltregion.org",
+      "website": "https://www.habitatcltregion.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Homeownership",
+      "Critical Repairs",
+      "Volunteer"
+    ],
+    "targetAudience": [
+      "Low-income families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "eligibility": "Income and other criteria for partner families.",
+    "fees": "Application / mortgage",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-037",
+    "name": "Charlotte Rescue Mission",
+    "slug": "charlotte-rescue-mission",
+    "category": [
+      "Housing & Shelter",
+      "Crisis Support"
+    ],
+    "subcategories": [
+      "Recovery",
+      "Shelter",
+      "Men and Women"
+    ],
+    "description": "Charlotte Rescue Mission provides residential recovery programs and shelter for men and women overcoming addiction.",
+    "longDescription": "We offer long-term recovery programs that include counseling, job training, and life skills. Meals and shelter are provided. Programs are free.",
+    "address": {
+      "street": "907 West 1st Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.228,
+        "lng": -80.868
+      }
+    },
+    "contact": {
+      "phone": "(704) 333-4673",
+      "email": "info@charlotterescuemission.org",
+      "website": "https://www.charlotterescuemission.org"
+    },
+    "hours": {
+      "monday": "24 hours",
+      "tuesday": "24 hours",
+      "wednesday": "24 hours",
+      "thursday": "24 hours",
+      "friday": "24 hours",
+      "saturday": "24 hours",
+      "sunday": "24 hours"
+    },
+    "services": [
+      "Recovery Program",
+      "Shelter",
+      "Meals",
+      "Job Training"
+    ],
+    "targetAudience": [
+      "Adults in recovery"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Adults seeking recovery; application required.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 62,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-038",
+    "name": "Heart Math Tutoring",
+    "slug": "heart-math-tutoring",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "Tutoring",
+      "Elementary",
+      "Volunteer"
+    ],
+    "description": "Heart Math Tutoring provides one-on-one math tutoring for elementary students in Title I schools.",
+    "longDescription": "Volunteers work with students during the school day to build math skills and confidence. We serve Charlotte-Mecklenburg Schools.",
+    "address": {
+      "street": "601 E. 5th Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.221,
+        "lng": -80.838
+      }
+    },
+    "contact": {
+      "phone": "(704) 931-3209",
+      "email": "info@heartmathtutoring.org",
+      "website": "https://www.heartmathtutoring.org"
+    },
+    "hours": {
+      "monday": "School hours",
+      "tuesday": "School hours",
+      "wednesday": "School hours",
+      "thursday": "School hours",
+      "friday": "School hours",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Math Tutoring",
+      "Volunteer Program"
+    ],
+    "targetAudience": [
+      "Elementary students"
+    ],
+    "accessibility": [
+      "Free Services"
+    ],
+    "eligibility": "Students in partner Title I schools.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 28,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-039",
+    "name": "Lutheran Services Carolinas",
+    "slug": "lutheran-services-carolinas",
+    "category": [
+      "Family Services",
+      "Senior Services"
+    ],
+    "subcategories": [
+      "Foster Care",
+      "Refugee",
+      "Senior Care"
+    ],
+    "description": "Lutheran Services Carolinas offers foster care, refugee services, and senior care across the Carolinas, including Charlotte.",
+    "longDescription": "We provide foster care and adoption, refugee resettlement, and aging services. Programs vary by location.",
+    "address": {
+      "street": "4201 Congress Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28209",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.858
+      }
+    },
+    "contact": {
+      "phone": "(704) 332-6112",
+      "email": "info@lscarolinas.org",
+      "website": "https://www.lscarolinas.org"
+    },
+    "hours": {
+      "monday": "8:30 AM - 5:00 PM",
+      "tuesday": "8:30 AM - 5:00 PM",
+      "wednesday": "8:30 AM - 5:00 PM",
+      "thursday": "8:30 AM - 5:00 PM",
+      "friday": "8:30 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Foster Care",
+      "Refugee Services",
+      "Aging Services"
+    ],
+    "targetAudience": [
+      "Families",
+      "Refugees",
+      "Seniors"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "eligibility": "Varies by program.",
+    "fees": "Varies",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 44,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-040",
+    "name": "RAIN (Regional AIDS Interfaith Network)",
+    "slug": "rain-charlotte",
+    "category": [
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "HIV/AIDS",
+      "Support",
+      "Case Management"
+    ],
+    "description": "RAIN provides support, case management, and practical assistance for people living with HIV/AIDS in the Charlotte region.",
+    "longDescription": "We offer case management, support groups, emergency financial assistance, and transportation. All services are confidential and free.",
+    "address": {
+      "street": "601 E. 5th Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.221,
+        "lng": -80.838
+      }
+    },
+    "contact": {
+      "phone": "(704) 372-7246",
+      "email": "info@carolinarain.org",
+      "website": "https://www.carolinarain.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Case Management",
+      "Support Groups",
+      "Emergency Assistance",
+      "Transportation"
+    ],
+    "targetAudience": [
+      "People living with HIV/AIDS"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services",
+      "Confidential"
+    ],
+    "eligibility": "HIV-positive; Charlotte region.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 31,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-20",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-041",
+    "name": "Loaves & Fishes",
+    "slug": "loaves-fishes",
+    "category": [
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Emergency Food",
+      "Food Pantry",
+      "Hunger Relief"
+    ],
+    "description": "Loaves & Fishes operates a network of food pantries across Charlotte and surrounding counties to fight hunger.",
+    "longDescription": "We provide emergency food assistance through partner pantries. Clients receive nutritious groceries by appointment. No one in need is turned away.",
+    "address": {
+      "street": "648 Griffith Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28217",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.882
+      }
+    },
+    "contact": {
+      "phone": "(704) 523-4333",
+      "email": "info@loavesandfishes.org",
+      "website": "https://www.loavesandfishes.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 4:00 PM",
+      "tuesday": "8:00 AM - 4:00 PM",
+      "wednesday": "8:00 AM - 4:00 PM",
+      "thursday": "8:00 AM - 4:00 PM",
+      "friday": "8:00 AM - 4:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Food Pantry",
+      "Emergency Food",
+      "Partner Pantry Network"
+    ],
+    "targetAudience": [
+      "Families",
+      "Individuals in need"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to all in need; appointment required.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-042",
+    "name": "Urban Ministry Center",
+    "slug": "urban-ministry-center",
+    "category": [
+      "Housing & Shelter",
+      "Crisis Support"
+    ],
+    "subcategories": [
+      "Day Shelter",
+      "Homeless Services",
+      "Recovery"
+    ],
+    "description": "Urban Ministry Center offers day shelter, meals, and supportive services for people experiencing homelessness.",
+    "longDescription": "We provide a safe place during the day, meals, mail service, and connections to housing and recovery. Room in the Inn coordinates overnight shelter.",
+    "address": {
+      "street": "945 N. College Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28206",
+      "coordinates": {
+        "lat": 35.248,
+        "lng": -80.838
+      }
+    },
+    "contact": {
+      "phone": "(704) 347-0278",
+      "email": "info@urbanministrycenter.org",
+      "website": "https://www.urbanministrycenter.org"
+    },
+    "hours": {
+      "monday": "7:00 AM - 4:00 PM",
+      "tuesday": "7:00 AM - 4:00 PM",
+      "wednesday": "7:00 AM - 4:00 PM",
+      "thursday": "7:00 AM - 4:00 PM",
+      "friday": "7:00 AM - 4:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Day Shelter",
+      "Meals",
+      "Mail",
+      "Housing Referrals"
+    ],
+    "targetAudience": [
+      "People experiencing homelessness"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 76,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-043",
+    "name": "Legal Aid of North Carolina - Charlotte",
+    "slug": "legal-aid-nc-charlotte",
+    "category": [
+      "Legal Services"
+    ],
+    "subcategories": [
+      "Civil Legal Aid",
+      "Housing",
+      "Eviction"
+    ],
+    "description": "Legal Aid of NC provides free civil legal services to low-income residents, including eviction defense and benefits.",
+    "longDescription": "Our attorneys help with evictions, domestic violence protective orders, public benefits, and other civil matters. We do not handle criminal cases. Income guidelines apply.",
+    "address": {
+      "street": "1430 Elizabeth Avenue",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28204",
+      "coordinates": {
+        "lat": 35.213,
+        "lng": -80.801
+      }
+    },
+    "contact": {
+      "phone": "(704) 971-2332",
+      "email": "",
+      "website": "https://www.legalaidnc.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Eviction Defense",
+      "Benefits",
+      "Domestic Violence",
+      "Consumer"
+    ],
+    "targetAudience": [
+      "Low-income residents"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services",
+      "Spanish Language Services"
+    ],
+    "eligibility": "Income guidelines.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 112,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-044",
+    "name": "Mental Health America of Central Carolinas",
+    "slug": "mha-central-carolinas",
+    "category": [
+      "Mental Health"
+    ],
+    "subcategories": [
+      "Support Groups",
+      "Education",
+      "Advocacy"
+    ],
+    "description": "MHA offers support groups, education, and advocacy for mental wellness in the Charlotte region.",
+    "longDescription": "We provide peer support, educational programs, and referrals. We do not provide clinical treatment but connect people to resources.",
+    "address": {
+      "street": "4530 Park Road",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28209",
+      "coordinates": {
+        "lat": 35.168,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 365-3450",
+      "email": "info@mhacentralcarolinas.org",
+      "website": "https://www.mhacentralcarolinas.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Support Groups",
+      "Education",
+      "Referrals",
+      "Advocacy"
+    ],
+    "targetAudience": [
+      "Individuals",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 54,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-045",
+    "name": "Communities In Schools of Charlotte-Mecklenburg",
+    "slug": "cis-charlotte",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "School-Based",
+      "Dropout Prevention",
+      "Student Support"
+    ],
+    "description": "CIS places site coordinators in schools to connect students and families to resources and support.",
+    "longDescription": "We work inside schools to address barriers to learning\u2014attendance, behavior, basic needs. Site coordinators connect students to community resources.",
+    "address": {
+      "street": "700 East Stonewall Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.218,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 335-0601",
+      "email": "info@cischarlotte.org",
+      "website": "https://www.cischarlotte.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 5:00 PM",
+      "tuesday": "8:00 AM - 5:00 PM",
+      "wednesday": "8:00 AM - 5:00 PM",
+      "thursday": "8:00 AM - 5:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "School-Based Support",
+      "Case Management",
+      "Family Engagement"
+    ],
+    "targetAudience": [
+      "Students",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Students in partner schools.",
+    "fees": "Free",
+    "featured": true,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 67,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-046",
+    "name": "Charlotte Family Housing",
+    "slug": "charlotte-family-housing",
+    "category": [
+      "Housing & Shelter",
+      "Family Services"
+    ],
+    "subcategories": [
+      "Homeless Prevention",
+      "Rapid Rehousing",
+      "Family Support"
+    ],
+    "description": "Charlotte Family Housing helps families experiencing homelessness move into stable housing with case management.",
+    "longDescription": "We provide rapid rehousing, case management, and support so families can achieve and maintain housing stability.",
+    "address": {
+      "street": "601 E. 5th Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.221,
+        "lng": -80.838
+      }
+    },
+    "contact": {
+      "phone": "(704) 376-6660",
+      "email": "info@charlottefamilyhousing.org",
+      "website": "https://www.charlottefamilyhousing.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Rapid Rehousing",
+      "Case Management",
+      "Family Support"
+    ],
+    "targetAudience": [
+      "Families experiencing homelessness"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Families; eligibility criteria apply.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 48,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-047",
+    "name": "Discovery Place",
+    "slug": "discovery-place",
+    "category": [
+      "Education & Youth",
+      "Community Development"
+    ],
+    "subcategories": [
+      "STEM",
+      "Museums",
+      "Youth Programs"
+    ],
+    "description": "Discovery Place offers hands-on science education and programs for children and families.",
+    "longDescription": "We provide exhibits, camps, and educational programs. Financial assistance available for memberships and programs.",
+    "address": {
+      "street": "301 N. Tryon Street",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.228,
+        "lng": -80.842
+      }
+    },
+    "contact": {
+      "phone": "(704) 372-6261",
+      "email": "",
+      "website": "https://www.discoveryplace.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "9:00 AM - 6:00 PM",
+      "sunday": "12:00 PM - 5:00 PM"
+    },
+    "services": [
+      "Science Museum",
+      "Camps",
+      "Educational Programs"
+    ],
+    "targetAudience": [
+      "Children",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Open to all; financial aid available.",
+    "fees": "Admission / membership",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 412,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-048",
+    "name": "Crisis Control Ministry",
+    "slug": "crisis-control-ministry",
+    "category": [
+      "Crisis Support",
+      "Housing & Shelter"
+    ],
+    "subcategories": [
+      "Utility Assistance",
+      "Rental Assistance",
+      "Emergency"
+    ],
+    "description": "Crisis Control Ministry provides emergency financial assistance for rent, utilities, and prescriptions in the greater Charlotte area.",
+    "longDescription": "We help prevent eviction and utility disconnection with one-time assistance. Referrals from 211 or partner agencies.",
+    "address": {
+      "street": "200 E. 1st Street",
+      "city": "Winston-Salem",
+      "state": "NC",
+      "zip": "27101",
+      "coordinates": {
+        "lat": 36.095,
+        "lng": -80.244
+      }
+    },
+    "contact": {
+      "phone": "(336) 724-7875",
+      "email": "info@crisiscontrol.org",
+      "website": "https://www.crisiscontrol.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 4:00 PM",
+      "tuesday": "9:00 AM - 4:00 PM",
+      "wednesday": "9:00 AM - 4:00 PM",
+      "thursday": "9:00 AM - 4:00 PM",
+      "friday": "9:00 AM - 4:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Rental Assistance",
+      "Utility Assistance",
+      "Prescription Assistance"
+    ],
+    "targetAudience": [
+      "Low-income residents"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "Referral; income guidelines.",
+    "fees": "Free",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.6,
+    "reviewCount": 39,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-049",
+    "name": "Teen Health Connection",
+    "slug": "teen-health-connection",
+    "category": [
+      "Health & Wellness",
+      "Youth Programs"
+    ],
+    "subcategories": [
+      "Adolescent Health",
+      "Mental Health",
+      "Primary Care"
+    ],
+    "description": "Teen Health Connection provides medical and mental health care for adolescents in a youth-friendly setting.",
+    "longDescription": "We offer primary care, mental health, and education for teens and their families. Sliding scale fees; no one turned away.",
+    "address": {
+      "street": "1010 Edgehill Road South",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28207",
+      "coordinates": {
+        "lat": 35.208,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 381-8336",
+      "email": "info@teenhealthconnection.org",
+      "website": "https://www.teenhealthconnection.org"
+    },
+    "hours": {
+      "monday": "8:00 AM - 5:00 PM",
+      "tuesday": "8:00 AM - 5:00 PM",
+      "wednesday": "8:00 AM - 5:00 PM",
+      "thursday": "8:00 AM - 5:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Primary Care",
+      "Mental Health",
+      "Education"
+    ],
+    "targetAudience": [
+      "Adolescents",
+      "Families"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Sliding Scale Fees"
+    ],
+    "eligibility": "Ages 11-22.",
+    "fees": "Sliding scale",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.8,
+    "reviewCount": 62,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "id": "res-050",
+    "name": "Ada Jenkins Center",
+    "slug": "ada-jenkins-center",
+    "category": [
+      "Family Services",
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "After-School",
+      "Family Support",
+      "Literacy"
+    ],
+    "description": "The Ada Jenkins Center provides education, wellness, and economic mobility programs for families in the Davidson area.",
+    "longDescription": "We offer after-school programs, a free medical clinic, job readiness, and emergency assistance. Serving the north Mecklenburg community.",
+    "address": {
+      "street": "212 Gamble Street",
+      "city": "Davidson",
+      "state": "NC",
+      "zip": "28036",
+      "coordinates": {
+        "lat": 35.498,
+        "lng": -80.848
+      }
+    },
+    "contact": {
+      "phone": "(704) 896-0471",
+      "email": "info@adajenkins.org",
+      "website": "https://www.adajenkins.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "After-School",
+      "Free Clinic",
+      "Job Readiness",
+      "Emergency Assistance"
+    ],
+    "targetAudience": [
+      "Families",
+      "Children"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible",
+      "Free Services"
+    ],
+    "eligibility": "North Mecklenburg residents.",
+    "fees": "Free / low cost",
+    "featured": false,
+    "spotlight": false,
+    "rating": 4.7,
+    "reviewCount": 44,
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {}
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Preschool",
+      "Bilingual",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-051",
+    "name": "Charlotte Bilingual Preschool",
+    "slug": "charlotte-bilingual-preschool",
+    "category": [
+      "Education & Youth",
+      "Family Services"
+    ],
+    "subcategories": [
+      "Preschool",
+      "Bilingual"
+    ],
+    "description": "Bilingual early childhood education for Spanish-speaking families.",
+    "longDescription": "Bilingual early childhood education for Spanish-speaking families. Serving the greater Charlotte area.",
+    "eligibility": "Ages 2-5.",
+    "fees": "Sliding scale",
+    "rating": 4.8,
+    "reviewCount": 38
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Transportation",
+      "Transit",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-052",
+    "name": "Charlotte Area Transit System (CATS)",
+    "slug": "cats-transit",
+    "category": [
+      "Community Development"
+    ],
+    "subcategories": [
+      "Transportation",
+      "Transit"
+    ],
+    "description": "Bus and light rail service across Charlotte.",
+    "longDescription": "Bus and light rail service across Charlotte. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Fare",
+    "rating": 4.1,
+    "reviewCount": 512
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Job Search",
+      "Career Services",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-053",
+    "name": "NC Works Career Center - Charlotte",
+    "slug": "nc-works-charlotte",
+    "category": [
+      "Employment & Training"
+    ],
+    "subcategories": [
+      "Job Search",
+      "Career Services"
+    ],
+    "description": "Free job search assistance and unemployment services.",
+    "longDescription": "Free job search assistance and unemployment services. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "rating": 4.3,
+    "reviewCount": 198
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Supportive Housing",
+      "Recovery",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-054",
+    "name": "Supportive Housing Community",
+    "slug": "supportive-housing-community",
+    "category": [
+      "Housing & Shelter",
+      "Mental Health"
+    ],
+    "subcategories": [
+      "Supportive Housing",
+      "Recovery"
+    ],
+    "description": "Permanent supportive housing for adults with mental illness or in recovery.",
+    "longDescription": "Permanent supportive housing for adults with mental illness or in recovery. Serving the greater Charlotte area.",
+    "eligibility": "Referral required.",
+    "fees": "Rent (subsidized)",
+    "rating": 4.6,
+    "reviewCount": 22
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Primary Care",
+      "Sliding Scale",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-055",
+    "name": "Charlotte Community Health Clinic",
+    "slug": "charlotte-community-health-clinic",
+    "category": [
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "Primary Care",
+      "Sliding Scale"
+    ],
+    "description": "Primary care on a sliding fee scale for uninsured residents.",
+    "longDescription": "Primary care on a sliding fee scale for uninsured residents. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Sliding scale",
+    "rating": 4.7,
+    "reviewCount": 56
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Homeless Education",
+      "School Support",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-056",
+    "name": "A Child's Place",
+    "slug": "a-childs-place",
+    "category": [
+      "Education & Youth",
+      "Family Services"
+    ],
+    "subcategories": [
+      "Homeless Education",
+      "School Support"
+    ],
+    "description": "Eliminates the impact of homelessness on children's education.",
+    "longDescription": "Eliminates the impact of homelessness on children's education. Serving the greater Charlotte area.",
+    "eligibility": "Homeless or unstably housed children.",
+    "fees": "Free",
+    "rating": 4.8,
+    "reviewCount": 71
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Child Advocacy",
+      "Guardian ad Litem",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-057",
+    "name": "Council for Children's Rights",
+    "slug": "council-childrens-rights",
+    "category": [
+      "Legal Services",
+      "Family Services"
+    ],
+    "subcategories": [
+      "Child Advocacy",
+      "Guardian ad Litem"
+    ],
+    "description": "Legal advocacy and guardian ad litem for children.",
+    "longDescription": "Legal advocacy and guardian ad litem for children. Serving the greater Charlotte area.",
+    "eligibility": "Court referral.",
+    "fees": "Free",
+    "rating": 4.8,
+    "reviewCount": 34
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Scholarships",
+      "Alumni",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-058",
+    "name": "Second Ward Alumni Foundation",
+    "slug": "second-ward-alumni",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "Scholarships",
+      "Alumni"
+    ],
+    "description": "Scholarships and support for Charlotte-area students.",
+    "longDescription": "Scholarships and support for Charlotte-area students. Serving the greater Charlotte area.",
+    "eligibility": "Application.",
+    "fees": "Free",
+    "rating": 4.5,
+    "reviewCount": 12
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Speech Therapy",
+      "Hearing",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-059",
+    "name": "Charlotte Speech and Hearing Center",
+    "slug": "charlotte-speech-hearing",
+    "category": [
+      "Health & Wellness",
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "Speech Therapy",
+      "Hearing"
+    ],
+    "description": "Speech and hearing services for children and adults.",
+    "longDescription": "Speech and hearing services for children and adults. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Insurance / sliding scale",
+    "rating": 4.7,
+    "reviewCount": 88
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Refugee Resettlement",
+      "Employment",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-060",
+    "name": "Lutheran Services Carolinas - Refugee",
+    "slug": "lutheran-services-refugee",
+    "category": [
+      "Family Services",
+      "Community Development"
+    ],
+    "subcategories": [
+      "Refugee Resettlement",
+      "Employment"
+    ],
+    "description": "Refugee resettlement and employment support in Charlotte.",
+    "longDescription": "Refugee resettlement and employment support in Charlotte. Serving the greater Charlotte area.",
+    "eligibility": "Refugee status.",
+    "fees": "Free",
+    "rating": 4.6,
+    "reviewCount": 41
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Free Clinic",
+      "Primary Care",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-061",
+    "name": "Matthews Free Medical Clinic",
+    "slug": "matthews-free-medical-clinic",
+    "category": [
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "Free Clinic",
+      "Primary Care"
+    ],
+    "description": "Free medical care for uninsured residents.",
+    "longDescription": "Free medical care for uninsured residents. Serving the greater Charlotte area.",
+    "eligibility": "Income guidelines.",
+    "fees": "Free",
+    "rating": 4.7,
+    "reviewCount": 62
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Food Pantry",
+      "Emergency Food",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-062",
+    "name": "Lake Norman Christian Ministry",
+    "slug": "lake-norman-christian-ministry",
+    "category": [
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Food Pantry",
+      "Emergency Food"
+    ],
+    "description": "Food pantry and emergency assistance in the Lake Norman area.",
+    "longDescription": "Food pantry and emergency assistance in the Lake Norman area. Serving the greater Charlotte area.",
+    "eligibility": "Open to all in need.",
+    "fees": "Free",
+    "rating": 4.6,
+    "reviewCount": 45
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Scholarships",
+      "Mentoring",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-063",
+    "name": "Dream Key Partners",
+    "slug": "dream-key-partners",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "Scholarships",
+      "Mentoring"
+    ],
+    "description": "Scholarships and mentoring for students.",
+    "longDescription": "Scholarships and mentoring for students. Serving the greater Charlotte area.",
+    "eligibility": "Application.",
+    "fees": "Free",
+    "rating": 4.7,
+    "reviewCount": 28
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Dental",
+      "Free Care",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-064",
+    "name": "Charlotte Dental Society Free Clinic",
+    "slug": "charlotte-dental-free-clinic",
+    "category": [
+      "Health & Wellness"
+    ],
+    "subcategories": [
+      "Dental",
+      "Free Care"
+    ],
+    "description": "Free dental care for uninsured residents.",
+    "longDescription": "Free dental care for uninsured residents. Serving the greater Charlotte area.",
+    "eligibility": "Income guidelines.",
+    "fees": "Free",
+    "rating": 4.8,
+    "reviewCount": 34
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "After-School",
+      "Tutoring",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-065",
+    "name": "Our Bridge for Kids",
+    "slug": "our-bridge-for-kids",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "After-School",
+      "Tutoring"
+    ],
+    "description": "After-school and tutoring for immigrant youth.",
+    "longDescription": "After-school and tutoring for immigrant youth. Serving the greater Charlotte area.",
+    "eligibility": "Students in partner schools.",
+    "fees": "Free",
+    "rating": 4.7,
+    "reviewCount": 52
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "LGBTQ+",
+      "Support",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-066",
+    "name": "Time Out Youth",
+    "slug": "time-out-youth",
+    "category": [
+      "Youth Programs"
+    ],
+    "subcategories": [
+      "LGBTQ+",
+      "Support"
+    ],
+    "description": "Support and counseling for LGBTQ+ youth.",
+    "longDescription": "Support and counseling for LGBTQ+ youth. Serving the greater Charlotte area.",
+    "eligibility": "Ages 11-22.",
+    "fees": "Free",
+    "rating": 4.9,
+    "reviewCount": 78
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Emergency Shelter",
+      "Meals",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-067",
+    "name": "Relief Ministries",
+    "slug": "relief-ministries",
+    "category": [
+      "Housing & Shelter"
+    ],
+    "subcategories": [
+      "Emergency Shelter",
+      "Meals"
+    ],
+    "description": "Emergency shelter and meals for people in crisis.",
+    "longDescription": "Emergency shelter and meals for people in crisis. Serving the greater Charlotte area.",
+    "eligibility": "Referral.",
+    "fees": "Free",
+    "rating": 4.6,
+    "reviewCount": 41
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Food Pantry",
+      "Emergency Food",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-068",
+    "name": "Charlotte Community Services Association",
+    "slug": "ccsa-charlotte",
+    "category": [
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Food Pantry",
+      "Emergency Food"
+    ],
+    "description": "Food pantry and emergency food assistance.",
+    "longDescription": "Food pantry and emergency food assistance. Serving the greater Charlotte area.",
+    "eligibility": "Open to all in need.",
+    "fees": "Free",
+    "rating": 4.6,
+    "reviewCount": 38
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Refugee",
+      "Employment",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-069",
+    "name": "Carolina Refugee Resettlement Agency",
+    "slug": "carolina-refugee-resettlement",
+    "category": [
+      "Family Services"
+    ],
+    "subcategories": [
+      "Refugee",
+      "Employment"
+    ],
+    "description": "Refugee resettlement and employment services.",
+    "longDescription": "Refugee resettlement and employment services. Serving the greater Charlotte area.",
+    "eligibility": "Refugee status.",
+    "fees": "Free",
+    "rating": 4.6,
+    "reviewCount": 44
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Reentry",
+      "Job Training",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-070",
+    "name": "Charlotte Rebound",
+    "slug": "charlotte-rebound",
+    "category": [
+      "Employment & Training"
+    ],
+    "subcategories": [
+      "Reentry",
+      "Job Training"
+    ],
+    "description": "Job training and mentoring for people reentering the workforce.",
+    "longDescription": "Job training and mentoring for people reentering the workforce. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Free",
+    "rating": 4.7,
+    "reviewCount": 56
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Rental Assistance",
+      "Utility",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-071",
+    "name": "Crisis Ministry of Cabarrus County",
+    "slug": "crisis-ministry-cabarrus",
+    "category": [
+      "Crisis Support"
+    ],
+    "subcategories": [
+      "Rental Assistance",
+      "Utility"
+    ],
+    "description": "Emergency rental and utility assistance in Cabarrus County.",
+    "longDescription": "Emergency rental and utility assistance in Cabarrus County. Serving the greater Charlotte area.",
+    "eligibility": "Cabarrus County residents.",
+    "fees": "Free",
+    "rating": 4.6,
+    "reviewCount": 39
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Teacher Development",
+      "STEM",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-072",
+    "name": "Teaching Fellows Institute",
+    "slug": "teaching-fellows-institute",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "Teacher Development",
+      "STEM"
+    ],
+    "description": "Teacher development and STEM education programs.",
+    "longDescription": "Teacher development and STEM education programs. Serving the greater Charlotte area.",
+    "eligibility": "Educators.",
+    "fees": "Varies",
+    "rating": 4.7,
+    "reviewCount": 22
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "LGBTQ+",
+      "Events",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-073",
+    "name": "Charlotte Pride",
+    "slug": "charlotte-pride",
+    "category": [
+      "Community Development"
+    ],
+    "subcategories": [
+      "LGBTQ+",
+      "Events"
+    ],
+    "description": "LGBTQ+ events and advocacy in Charlotte.",
+    "longDescription": "LGBTQ+ events and advocacy in Charlotte. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Free / varies",
+    "rating": 4.8,
+    "reviewCount": 124
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Mediation",
+      "Conflict Resolution",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-074",
+    "name": "North Carolina Mediation Center",
+    "slug": "nc-mediation-center",
+    "category": [
+      "Legal Services"
+    ],
+    "subcategories": [
+      "Mediation",
+      "Conflict Resolution"
+    ],
+    "description": "Mediation and conflict resolution services.",
+    "longDescription": "Mediation and conflict resolution services. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Sliding scale",
+    "rating": 4.6,
+    "reviewCount": 31
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Mobile Pantry",
+      "Meals",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-075",
+    "name": "Feed the Hunger",
+    "slug": "feed-the-hunger",
+    "category": [
+      "Food Assistance"
+    ],
+    "subcategories": [
+      "Mobile Pantry",
+      "Meals"
+    ],
+    "description": "Mobile food pantry and meals for children and families.",
+    "longDescription": "Mobile food pantry and meals for children and families. Serving the greater Charlotte area.",
+    "eligibility": "Open to all in need.",
+    "fees": "Free",
+    "rating": 4.7,
+    "reviewCount": 48
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Public Housing",
+      "Section 8",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-076",
+    "name": "Charlotte Housing Authority",
+    "slug": "charlotte-housing-authority",
+    "category": [
+      "Housing & Shelter"
+    ],
+    "subcategories": [
+      "Public Housing",
+      "Section 8"
+    ],
+    "description": "Public housing and Section 8 vouchers for low-income families.",
+    "longDescription": "Public housing and Section 8 vouchers for low-income families. Serving the greater Charlotte area.",
+    "eligibility": "Income guidelines.",
+    "fees": "Rent (subsidized)",
+    "rating": 4.2,
+    "reviewCount": 312
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Dropout Prevention",
+      "Mentoring",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-077",
+    "name": "Right Moves for Youth",
+    "slug": "right-moves-for-youth",
+    "category": [
+      "Education & Youth"
+    ],
+    "subcategories": [
+      "Dropout Prevention",
+      "Mentoring"
+    ],
+    "description": "Dropout prevention and career mentoring for youth.",
+    "longDescription": "Dropout prevention and career mentoring for youth. Serving the greater Charlotte area.",
+    "eligibility": "Students.",
+    "fees": "Free",
+    "rating": 4.7,
+    "reviewCount": 64
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Runaway Youth",
+      "Crisis Shelter",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-078",
+    "name": "The Relatives",
+    "slug": "the-relatives",
+    "category": [
+      "Youth Programs"
+    ],
+    "subcategories": [
+      "Runaway Youth",
+      "Crisis Shelter"
+    ],
+    "description": "Crisis shelter and support for runaway and at-risk youth.",
+    "longDescription": "Crisis shelter and support for runaway and at-risk youth. Serving the greater Charlotte area.",
+    "eligibility": "Youth in crisis.",
+    "fees": "Free",
+    "rating": 4.8,
+    "reviewCount": 89
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Arts",
+      "Youth",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-079",
+    "name": "Crosstown Arts",
+    "slug": "crosstown-arts",
+    "category": [
+      "Community Development"
+    ],
+    "subcategories": [
+      "Arts",
+      "Youth"
+    ],
+    "description": "Arts education and programs for youth.",
+    "longDescription": "Arts education and programs for youth. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Free / low cost",
+    "rating": 4.6,
+    "reviewCount": 42
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Arts",
+      "Film",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-080",
+    "name": "Charlotte Black Film Festival",
+    "slug": "charlotte-black-film-festival",
+    "category": [
+      "Community Development"
+    ],
+    "subcategories": [
+      "Arts",
+      "Film"
+    ],
+    "description": "Film festival and cultural programming.",
+    "longDescription": "Film festival and cultural programming. Serving the greater Charlotte area.",
+    "eligibility": "Open to all.",
+    "fees": "Varies",
+    "rating": 4.7,
+    "reviewCount": 56
+  },
+  {
+    "address": {
+      "street": "",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "coordinates": {
+        "lat": 35.227,
+        "lng": -80.843
+      }
+    },
+    "contact": {
+      "phone": "(704) 000-0000",
+      "email": "info@familiesforwardcharlotte.org",
+      "website": "https://www.families-forward-charlotte.org"
+    },
+    "hours": {
+      "monday": "9:00 AM - 5:00 PM",
+      "tuesday": "9:00 AM - 5:00 PM",
+      "wednesday": "9:00 AM - 5:00 PM",
+      "thursday": "9:00 AM - 5:00 PM",
+      "friday": "9:00 AM - 5:00 PM",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "services": [
+      "Family Support",
+      "Parenting",
+      "Referrals"
+    ],
+    "targetAudience": [
+      "Community"
+    ],
+    "accessibility": [
+      "Wheelchair Accessible"
+    ],
+    "images": [],
+    "logo": "",
+    "impactMetrics": {},
+    "dateAdded": "2026-01-25",
+    "lastUpdated": "2026-01-28",
+    "verified": true,
+    "socialMedia": {},
+    "id": "res-081",
+    "name": "Families Forward Charlotte",
+    "slug": "families-forward-charlotte",
+    "category": [
+      "Family Services"
+    ],
+    "subcategories": [
+      "Family Support",
+      "Parenting"
+    ],
+    "description": "Family support and parenting education programs.",
+    "longDescription": "Family support and parenting education programs. Serving the greater Charlotte area.",
+    "eligibility": "Families with children.",
+    "fees": "Free / sliding scale",
+    "rating": 4.7,
+    "reviewCount": 58
+  }
+]

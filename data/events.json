@@ -1,0 +1,302 @@
+[
+  {
+    "id": "evt-001",
+    "title": "NC State Career Expo 2026",
+    "slug": "nc-state-career-expo-2026",
+    "description": "Annual career fair connecting job seekers with employers across North Carolina. Bring resumes and dress for success.",
+    "date": "2026-02-15",
+    "time": "10:00 AM - 3:00 PM",
+    "location": {
+      "name": "Charlotte Convention Center",
+      "address": "501 S College St, Charlotte, NC 28202",
+      "virtual": false
+    },
+    "category": "Employment & Training",
+    "organizer": "NC Department of Commerce",
+    "link": "https://www.nccommerce.com/grants-incentives/workforce-development",
+    "featured": true
+  },
+  {
+    "id": "evt-002",
+    "title": "NAMI Family Support Group",
+    "slug": "nami-family-support-group",
+    "description": "Free peer-led support group for family members of individuals living with mental illness. Confidential and welcoming.",
+    "date": "2026-02-28",
+    "time": "6:00 PM - 7:30 PM",
+    "location": {
+      "name": "NAMI Charlotte Office",
+      "address": "4530 Park Road, Charlotte, NC 28209",
+      "virtual": false
+    },
+    "category": "Mental Health",
+    "organizer": "NAMI Charlotte",
+    "link": "https://www.namicharlotte.org/support-and-education/support-groups",
+    "featured": true
+  },
+  {
+    "id": "evt-003",
+    "title": "Connection Recovery Support Group",
+    "slug": "connection-recovery-support-group",
+    "description": "Weekly support group for individuals in recovery. Peer-led and open to all.",
+    "date": "2026-03-05",
+    "time": "5:30 PM - 7:00 PM",
+    "location": {
+      "name": "Virtual (Zoom)",
+      "address": "",
+      "virtual": true
+    },
+    "category": "Mental Health",
+    "organizer": "NAMI Charlotte",
+    "link": "https://www.namicharlotte.org",
+    "featured": false
+  },
+  {
+    "id": "evt-004",
+    "title": "Second Harvest Mobile Pantry - East Charlotte",
+    "slug": "second-harvest-mobile-pantry-east",
+    "description": "Free fresh produce and groceries for families in need. No appointment required. Bring bags or boxes.",
+    "date": "2026-02-08",
+    "time": "10:00 AM - 12:00 PM",
+    "location": {
+      "name": "East Charlotte Community Center",
+      "address": "501 N. Tryon St, Charlotte, NC 28202",
+      "virtual": false
+    },
+    "category": "Food Assistance",
+    "organizer": "Second Harvest Food Bank of Metrolina",
+    "link": "https://www.secondharvestmetrolina.org",
+    "featured": true
+  },
+  {
+    "id": "evt-005",
+    "title": "Free Health Screening Day",
+    "slug": "free-health-screening-day",
+    "description": "Free blood pressure, glucose, and basic health screenings. No insurance required. Bilingual staff available.",
+    "date": "2026-02-22",
+    "time": "9:00 AM - 2:00 PM",
+    "location": {
+      "name": "Care Ring",
+      "address": "1100 Hawthorne Lane, Charlotte, NC 28203",
+      "virtual": false
+    },
+    "category": "Health & Wellness",
+    "organizer": "Care Ring",
+    "link": "https://www.carering.org",
+    "featured": true
+  },
+  {
+    "id": "evt-006",
+    "title": "Rental Assistance Info Session",
+    "slug": "rental-assistance-info-session",
+    "description": "Learn about emergency rental and utility assistance. Staff will explain eligibility and how to apply.",
+    "date": "2026-02-12",
+    "time": "1:00 PM - 3:00 PM",
+    "location": {
+      "name": "Crisis Assistance Ministry",
+      "address": "500-A Spratt Street, Charlotte, NC 28206",
+      "virtual": false
+    },
+    "category": "Housing & Shelter",
+    "organizer": "Crisis Assistance Ministry",
+    "link": "https://www.crisisassistance.org",
+    "featured": false
+  },
+  {
+    "id": "evt-007",
+    "title": "Job Readiness Workshop",
+    "slug": "job-readiness-workshop",
+    "description": "Free workshop on resume writing, interview skills, and job search strategies. Registration recommended.",
+    "date": "2026-02-19",
+    "time": "10:00 AM - 12:00 PM",
+    "location": {
+      "name": "Goodwill Career Center",
+      "address": "5301 Wilkinson Boulevard, Charlotte, NC 28208",
+      "virtual": false
+    },
+    "category": "Employment & Training",
+    "organizer": "Goodwill Industries of the Southern Piedmont",
+    "link": "https://www.goodwillsp.org",
+    "featured": false
+  },
+  {
+    "id": "evt-008",
+    "title": "Classroom Central Teacher Supply Day",
+    "slug": "classroom-central-teacher-supply-day",
+    "description": "Qualifying teachers can shop for free classroom supplies. Bring school ID and proof of eligibility.",
+    "date": "2026-02-25",
+    "time": "9:00 AM - 4:00 PM",
+    "location": {
+      "name": "Classroom Central",
+      "address": "2116 Wilkinson Boulevard, Charlotte, NC 28208",
+      "virtual": false
+    },
+    "category": "Education & Youth",
+    "organizer": "Classroom Central",
+    "link": "https://www.classroomcentral.org",
+    "featured": false
+  },
+  {
+    "id": "evt-009",
+    "title": "Legal Aid Clinic - Housing & Eviction",
+    "slug": "legal-aid-clinic-housing",
+    "description": "Free legal advice for tenants facing eviction or housing issues. Walk-in or call to schedule.",
+    "date": "2026-03-01",
+    "time": "9:00 AM - 12:00 PM",
+    "location": {
+      "name": "Legal Aid of NC - Charlotte",
+      "address": "1430 Elizabeth Avenue, Charlotte, NC 28204",
+      "virtual": false
+    },
+    "category": "Legal Services",
+    "organizer": "Legal Aid of North Carolina",
+    "link": "https://www.legalaidnc.org",
+    "featured": false
+  },
+  {
+    "id": "evt-010",
+    "title": "Community Resource Fair",
+    "slug": "community-resource-fair",
+    "description": "One-stop event to learn about food, housing, health, and employment resources. Dozens of organizations present.",
+    "date": "2026-03-15",
+    "time": "11:00 AM - 3:00 PM",
+    "location": {
+      "name": "Central Piedmont Community College",
+      "address": "1201 Elizabeth Avenue, Charlotte, NC 28204",
+      "virtual": false
+    },
+    "category": "Community Development",
+    "organizer": "United Way of Central Carolinas",
+    "link": "https://www.uwcentralcarolinas.org",
+    "featured": true
+  },
+  {
+    "id": "evt-011",
+    "title": "Free Tax Preparation (VITA)",
+    "slug": "free-tax-preparation-vita",
+    "description": "Free tax preparation for low-to-moderate income families. IRS-certified volunteers. Bring ID and documents.",
+    "date": "2026-03-08",
+    "time": "9:00 AM - 3:00 PM",
+    "location": { "name": "Charlotte Mecklenburg Library - Main", "address": "310 N. Tryon St, Charlotte, NC 28202", "virtual": false },
+    "category": "Community Development",
+    "organizer": "United Way of Central Carolinas",
+    "link": "https://www.uwcentralcarolinas.org",
+    "featured": false
+  },
+  {
+    "id": "evt-012",
+    "title": "NAMI Walk for Mental Health",
+    "slug": "nami-walk-2026",
+    "description": "Annual walk to raise awareness and funds for mental health. Family-friendly. Registration required.",
+    "date": "2026-04-12",
+    "time": "8:00 AM - 12:00 PM",
+    "location": { "name": "Freedom Park", "address": "2430 Cumberland Ave, Charlotte, NC 28203", "virtual": false },
+    "category": "Mental Health",
+    "organizer": "NAMI Charlotte",
+    "link": "https://www.namicharlotte.org",
+    "featured": true
+  },
+  {
+    "id": "evt-013",
+    "title": "Second Harvest Volunteer Orientation",
+    "slug": "second-harvest-volunteer-orientation",
+    "description": "Learn how to volunteer at the food bank. Sorting, packing, and distribution opportunities.",
+    "date": "2026-02-20",
+    "time": "10:00 AM - 11:00 AM",
+    "location": { "name": "Second Harvest Food Bank", "address": "500 Spratt Street, Charlotte, NC 28206", "virtual": false },
+    "category": "Food Assistance",
+    "organizer": "Second Harvest Food Bank of Metrolina",
+    "link": "https://www.secondharvestmetrolina.org",
+    "featured": false
+  },
+  {
+    "id": "evt-014",
+    "title": "Financial Literacy Workshop",
+    "slug": "financial-literacy-workshop",
+    "description": "Free workshop on budgeting, credit, and saving. Bilingual options available.",
+    "date": "2026-03-10",
+    "time": "6:00 PM - 8:00 PM",
+    "location": { "name": "Urban League of Central Carolinas", "address": "740 West Trade St, Charlotte, NC 28202", "virtual": false },
+    "category": "Employment & Training",
+    "organizer": "Urban League of Central Carolinas",
+    "link": "https://www.ulcc.org",
+    "featured": false
+  },
+  {
+    "id": "evt-015",
+    "title": "Safe Alliance 5K for Hope",
+    "slug": "safe-alliance-5k",
+    "description": "5K run/walk to support survivors of domestic violence and sexual assault. All ages welcome.",
+    "date": "2026-04-05",
+    "time": "8:00 AM - 10:00 AM",
+    "location": { "name": "First Ward Park", "address": "301 E. 7th St, Charlotte, NC 28202", "virtual": false },
+    "category": "Crisis Support",
+    "organizer": "Safe Alliance",
+    "link": "https://www.safealliance.org",
+    "featured": true
+  },
+  {
+    "id": "evt-016",
+    "title": "Senior Health Fair",
+    "slug": "senior-health-fair-2026",
+    "description": "Free health screenings, flu shots, and resource tables for seniors. Bring ID.",
+    "date": "2026-03-22",
+    "time": "9:00 AM - 1:00 PM",
+    "location": { "name": "Senior Center - Sugaw Creek", "address": "101 W. Sugar Creek Rd, Charlotte, NC 28213", "virtual": false },
+    "category": "Senior Services",
+    "organizer": "Council on Aging",
+    "link": "https://www.coacharlotte.org",
+    "featured": false
+  },
+  {
+    "id": "evt-017",
+    "title": "Youth Job Fair",
+    "slug": "youth-job-fair-2026",
+    "description": "Employers hiring teens and young adults. Bring resumes. Dress for success.",
+    "date": "2026-03-28",
+    "time": "2:00 PM - 6:00 PM",
+    "location": { "name": "CPCC Central Campus", "address": "1201 Elizabeth Ave, Charlotte, NC 28204", "virtual": false },
+    "category": "Employment & Training",
+    "organizer": "NC Works / CPCC",
+    "link": "https://www.cpcc.edu",
+    "featured": true
+  },
+  {
+    "id": "evt-018",
+    "title": "Legal Aid Clinic - Benefits & Appeals",
+    "slug": "legal-aid-clinic-benefits",
+    "description": "Free legal advice for SNAP, Medicaid, and disability appeals. Walk-in or call to schedule.",
+    "date": "2026-03-15",
+    "time": "9:00 AM - 12:00 PM",
+    "location": { "name": "Legal Aid of NC - Charlotte", "address": "1430 Elizabeth Ave, Charlotte, NC 28204", "virtual": false },
+    "category": "Legal Services",
+    "organizer": "Legal Aid of North Carolina",
+    "link": "https://www.legalaidnc.org",
+    "featured": false
+  },
+  {
+    "id": "evt-019",
+    "title": "Habitat for Humanity Build Day",
+    "slug": "habitat-build-day",
+    "description": "Volunteer to build or repair homes. No experience needed. Registration required.",
+    "date": "2026-04-19",
+    "time": "8:00 AM - 3:00 PM",
+    "location": { "name": "Habitat Charlotte Region", "address": "3815 Latrobe Dr, Charlotte, NC 28211", "virtual": false },
+    "category": "Housing & Shelter",
+    "organizer": "Habitat for Humanity of the Charlotte Region",
+    "link": "https://www.habitatcltregion.org",
+    "featured": false
+  },
+  {
+    "id": "evt-020",
+    "title": "Community Health & Resource Fair",
+    "slug": "community-health-resource-fair",
+    "description": "Free health screenings, vaccines, and 50+ resource tables. Food and activities for kids.",
+    "date": "2026-04-26",
+    "time": "10:00 AM - 2:00 PM",
+    "location": { "name": "Boys & Girls Club - West Charlotte", "address": "901 Baxter St, Charlotte, NC 28202", "virtual": false },
+    "category": "Health & Wellness",
+    "organizer": "Care Ring / United Way",
+    "link": "https://www.carering.org",
+    "featured": true
+  }
+]

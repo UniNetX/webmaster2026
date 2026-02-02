@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Items | Charlotte Connect</title>
+  <meta name="description" content="Your saved resources and events on Charlotte Connect.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main page-saved">
+    <div class="container">
+      <header class="saved-page-header">
+        <h1 class="section-title">Saved items</h1>
+        <p class="section-subtitle">Resources and events you’ve saved for later</p>
+      </header>
+
+      <section class="saved-section" id="resources" aria-labelledby="saved-resources-title">
+        <h2 id="saved-resources-title" class="saved-section-title">Saved resources</h2>
+        <div id="saved-resources-container" class="saved-resources-container" aria-live="polite">
+          <p class="saved-loading">Loading…</p>
+        </div>
+      </section>
+
+      <section class="saved-section" id="events" aria-labelledby="saved-events-title">
+        <h2 id="saved-events-title" class="saved-section-title">Saved events</h2>
+        <div id="saved-events-container" class="saved-events-container" aria-live="polite">
+          <p class="saved-loading">Loading…</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/user-menu.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      function esc(s) {
+        if (!s) return '';
+        var d = document.createElement('div');
+        d.textContent = s;
+        return d.innerHTML;
+      }
+      function initSaved() {
+        var authRef = typeof auth !== 'undefined' ? auth : null;
+        if (!authRef) {
+          setTimeout(function() {
+            if (typeof auth === 'undefined' || !auth) {
+              window.location.href = 'login.html';
+            } else {
+              initSaved();
+            }
+          }, 150);
+          return;
+        }
+        authRef.onAuthStateChanged(function(user) {
+          if (!user) {
+            window.location.href = 'login.html';
+            return;
+          }
+          loadSavedContent();
+        });
+      }
+      async function loadSavedContent() {
+        var resContainer = document.getElementById('saved-resources-container');
+        var evtContainer = document.getElementById('saved-events-container');
+        if (!resContainer || !evtContainer) return;
+        var hasSave = typeof getSavedResources === 'function';
+        var hasEvents = typeof getSavedEvents === 'function';
+        if (!hasSave && !hasEvents) {
+          resContainer.innerHTML = '<p class="saved-empty">Sign in to see your saved items.</p>';
+          evtContainer.innerHTML = '';
+          return;
+        }
+        if (hasSave) {
+          var slugs = await getSavedResources();
+          try {
+            var resJson = await fetch('data/resources.json').then(function(r) { return r.json(); });
+            var saved = resJson.filter(function(r) { return slugs.indexOf(r.slug) !== -1; });
+            if (saved.length === 0) {
+              resContainer.innerHTML = '<div class="saved-empty-state">' +
+                '<p class="saved-empty-text">No saved resources yet</p>' +
+                '<p class="saved-empty-hint">Browse the <a href="directory.html">directory</a> and save resources you want to remember.</p></div>';
+            } else {
+              resContainer.innerHTML = '<div class="saved-resources-grid">' + saved.map(function(r) {
+                var cat = (r.category && r.category[0]) ? r.category[0] : 'Community';
+                var desc = (r.description || '').slice(0, 120) + '...';
+                var url = 'resource.html?slug=' + encodeURIComponent(r.slug);
+                return '<article class="saved-resource-card" data-slug="' + esc(r.slug) + '">' +
+                  '<span class="saved-resource-category">' + esc(cat) + '</span>' +
+                  '<h3 class="saved-resource-title"><a href="' + url + '">' + esc(r.name) + '</a></h3>' +
+                  '<p class="saved-resource-desc">' + esc(desc) + '</p>' +
+                  '<div class="saved-resource-actions">' +
+                  '<a href="' + url + '" class="btn btn-ghost btn-sm">View details</a>' +
+                  '<button type="button" class="btn btn-ghost btn-sm btn-unsave-resource" data-slug="' + esc(r.slug) + '" title="Remove from saved">Remove</button>' +
+                  '</div></article>';
+              }).join('') + '</div>';
+              bindUnsaveResourceButtons();
+            }
+          } catch (e) {
+            resContainer.innerHTML = '<p class="saved-error">Could not load saved resources.</p>';
+          }
+        } else {
+          resContainer.innerHTML = '<p class="saved-empty">No saved resources.</p>';
+        }
+        if (hasEvents) {
+          var eventIds = await getSavedEvents();
+          try {
+            var evtJson = await fetch('data/events.json').then(function(r) { return r.json(); });
+            var savedEvts = evtJson.filter(function(e) { return eventIds.indexOf(e.id) !== -1; });
+            if (savedEvts.length === 0) {
+              evtContainer.innerHTML = '<div class="saved-empty-state">' +
+                '<p class="saved-empty-text">No saved events yet</p>' +
+                '<p class="saved-empty-hint">Visit <a href="events.html">Upcoming Events</a> or the <a href="index.html">homepage</a> to save events.</p></div>';
+            } else {
+              evtContainer.innerHTML = '<div class="saved-events-list">' + savedEvts.map(function(e) {
+                var d = e.date ? new Date(e.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '';
+                var loc = e.location && e.location.name ? e.location.name : (e.location && e.location.virtual ? 'Virtual' : '');
+                var meta = (e.time || '') + (loc ? ' · ' + loc : '');
+                var link = e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Learn more</a>' : '';
+                return '<article class="saved-event-card" data-event-id="' + esc(e.id) + '">' +
+                  '<p class="saved-event-date">' + esc(d) + '</p>' +
+                  '<h3 class="saved-event-title">' + esc(e.title) + '</h3>' +
+                  '<p class="saved-event-meta">' + esc(meta) + '</p>' +
+                  '<p class="saved-event-desc">' + esc((e.description || '').slice(0, 100)) + (e.description && e.description.length > 100 ? '…' : '') + '</p>' +
+                  '<div class="saved-event-actions">' + link +
+                  '<button type="button" class="btn btn-ghost btn-sm btn-unsave-event" data-event-id="' + esc(e.id) + '" title="Remove from saved">Remove</button></div></article>';
+              }).join('') + '</div>';
+              bindUnsaveEventButtons();
+            }
+          } catch (e) {
+            evtContainer.innerHTML = '<p class="saved-error">Could not load saved events.</p>';
+          }
+        } else {
+          evtContainer.innerHTML = '<p class="saved-empty">No saved events.</p>';
+        }
+      }
+      function bindUnsaveResourceButtons() {
+        document.querySelectorAll('.btn-unsave-resource').forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            var slug = btn.getAttribute('data-slug');
+            var card = btn.closest('.saved-resource-card');
+            if (typeof unsaveResource !== 'function' || !slug) return;
+            unsaveResource(slug).then(function(r) {
+              if (r && r.success && card) card.remove();
+            });
+          });
+        });
+      }
+      function bindUnsaveEventButtons() {
+        document.querySelectorAll('.btn-unsave-event').forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            var id = btn.getAttribute('data-event-id');
+            var card = btn.closest('.saved-event-card');
+            if (typeof unsaveEvent !== 'function' || !id) return;
+            unsaveEvent(id).then(function(r) {
+              if (r && r.success && card) card.remove();
+            });
+          });
+        });
+      }
+      async function handleLogout() {
+        var result = await signOut();
+        if (result.success) window.location.href = 'index.html';
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initSaved);
+      } else {
+        initSaved();
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "Health & Wellness": {
+    "icon": "",
+    "color": "#10B981",
+    "count": 45,
+    "examples": ["Care Ring Health", "MedAssist", "Community Health Centers"],
+    "subcategories": ["Primary Care", "Prescription Assistance", "Health Screenings", "Chronic Disease"]
+  },
+  "Food Assistance": {
+    "icon": "",
+    "color": "#F59E0B",
+    "count": 38,
+    "examples": ["Second Harvest", "Loaves & Fishes", "Community Table"],
+    "subcategories": ["Emergency Food", "Food Pantry", "Mobile Pantries", "Meals"]
+  },
+  "Housing & Shelter": {
+    "icon": "",
+    "color": "#3B82F6",
+    "count": 28,
+    "examples": ["Crisis Assistance Ministry", "Urban Ministry Center", "Salvation Army"],
+    "subcategories": ["Rental Assistance", "Emergency Shelter", "Affordable Housing", "Utility Assistance"]
+  },
+  "Education & Youth": {
+    "icon": "",
+    "color": "#8B5CF6",
+    "count": 52,
+    "examples": ["Classroom Central", "Communities In Schools", "Charlotte Mecklenburg Library"],
+    "subcategories": ["School Supplies", "Tutoring", "After-School", "Literacy"]
+  },
+  "Employment & Training": {
+    "icon": "",
+    "color": "#EF4444",
+    "count": 24,
+    "examples": ["Goodwill Career Centers", "CPCC Workforce", "Urban League"],
+    "subcategories": ["Job Training", "Career Centers", "Workforce Development", "Resume Help"]
+  },
+  "Legal Services": {
+    "icon": "",
+    "color": "#6366F1",
+    "count": 15,
+    "examples": ["Legal Aid of NC", "Charlotte Center for Legal Advocacy"],
+    "subcategories": ["Civil Legal Aid", "Housing", "Family Law", "Immigration"]
+  },
+  "Mental Health": {
+    "icon": "",
+    "color": "#EC4899",
+    "count": 32,
+    "examples": ["Mental Health America", "Alexander Youth Network", "Hope Way"],
+    "subcategories": ["Support Groups", "Counseling", "Crisis", "Advocacy"]
+  },
+  "Senior Services": {
+    "icon": "",
+    "color": "#14B8A6",
+    "count": 22,
+    "examples": ["Meals on Wheels", "Senior Centers", "Elder Care Resources"],
+    "subcategories": ["Meals", "Transportation", "Information & Referral", "Senior Centers"]
+  },
+  "Youth Programs": {
+    "icon": "",
+    "color": "#F97316",
+    "count": 41,
+    "examples": ["YMCA Charlotte", "Boys & Girls Clubs", "Project LIFT"],
+    "subcategories": ["After-School", "Summer Camp", "Mentoring", "Sports"]
+  },
+  "Crisis Support": {
+    "icon": "",
+    "color": "#DC2626",
+    "count": 18,
+    "examples": ["Crisis Control Ministry", "Safe Alliance", "Hotlines"],
+    "subcategories": ["24/7 Helpline", "Domestic Violence", "Crisis Line", "Shelter"]
+  },
+  "Family Services": {
+    "icon": "",
+    "color": "#A855F7",
+    "count": 35,
+    "examples": ["Families Forward Charlotte", "Thompson Child & Family Focus"],
+    "subcategories": ["Family Support", "Parenting", "Foster Care", "Child Development"]
+  },
+  "Community Development": {
+    "icon": "",
+    "color": "#0EA5E9",
+    "count": 20,
+    "examples": ["United Way", "Foundation For The Carolinas", "SHARE Charlotte"],
+    "subcategories": ["211", "Nonprofit Directory", "Giving", "Volunteer"]
+  }
+}

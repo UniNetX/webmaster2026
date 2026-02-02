@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get help now - Crisis lines, 211, emergency food and housing in Charlotte.">
+  <title>Get Help Now | Charlotte Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+            <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="container">
+      <h1 class="section-title">Get Help Now</h1>
+      <p class="section-subtitle">Crisis lines and quick links for urgent needs in Charlotte</p>
+
+      <section class="get-help-section" aria-labelledby="crisis-heading">
+        <h2 id="crisis-heading" class="about-heading">Crisis & Mental Health</h2>
+        <ul class="get-help-list">
+          <li><strong>988 Suicide & Crisis Lifeline</strong> — Call or text <a href="tel:988">988</a> for free, confidential support 24/7. <a href="https://988lifeline.org" target="_blank" rel="noopener">988lifeline.org</a></li>
+          <li><strong>211</strong> — Call <a href="tel:211">211</a> for free 24/7 information and referral for health and human services across North Carolina.</li>
+          <li><strong>NAMI Charlotte</strong> — Support and education for individuals and families. <a href="tel:7043338216">(704) 333-8216</a>. <a href="resource.html?slug=nami-charlotte">View in directory</a></li>
+        </ul>
+      </section>
+
+      <section class="get-help-section" aria-labelledby="safety-heading">
+        <h2 id="safety-heading" class="about-heading">Safety & Domestic Violence</h2>
+        <ul class="get-help-list">
+          <li><strong>Safe Alliance (24/7)</strong> — Crisis line for domestic violence and sexual assault. <a href="tel:7043329034">(704) 332-9034</a>. <a href="resource.html?slug=safe-alliance">View in directory</a></li>
+          <li><strong>National Domestic Violence Hotline</strong> — <a href="tel:8007997233">1-800-799-7233</a> or text START to 88788.</li>
+        </ul>
+      </section>
+
+      <section class="get-help-section" aria-labelledby="food-heading">
+        <h2 id="food-heading" class="about-heading">Need Food Today</h2>
+        <ul class="get-help-list">
+          <li><strong>Second Harvest Food Bank</strong> — Partner pantries and mobile pantries. <a href="tel:7043761785">(704) 376-1785</a>. <a href="directory.html?category=Food%20Assistance">Food Assistance directory</a></li>
+          <li><strong>Loaves & Fishes</strong> — Emergency food pantries. <a href="tel:7045234333">(704) 523-4333</a>. <a href="resource.html?slug=loaves-and-fishes">View in directory</a></li>
+        </ul>
+      </section>
+
+      <section class="get-help-section" aria-labelledby="housing-heading">
+        <h2 id="housing-heading" class="about-heading">Housing & Rent Help</h2>
+        <ul class="get-help-list">
+          <li><strong>Crisis Assistance Ministry</strong> — Emergency rental and utility assistance. <a href="tel:7043713001">(704) 371-3001</a>. <a href="resource.html?slug=crisis-assistance-ministry">View in directory</a></li>
+          <li><strong>Roof Above</strong> — Shelter, day services, and housing for people experiencing homelessness. <a href="tel:7043344637">(704) 334-4637</a>. <a href="spotlight/roof-above.html">Read spotlight</a></li>
+          <li><strong>Urban Ministry Center (Roof Above)</strong> — Day shelter, mail, showers, housing navigation. <a href="tel:7043470278">(704) 347-0278</a>. <a href="directory.html?category=Housing%20%26%20Shelter">Housing directory</a></li>
+        </ul>
+      </section>
+
+      <section class="get-help-section" aria-labelledby="youth-heading">
+        <h2 id="youth-heading" class="about-heading">Youth & Families</h2>
+        <ul class="get-help-list">
+          <li><strong>Time Out Youth</strong> — Support for LGBTQ+ youth. <a href="tel:7043448335">(704) 344-8335</a>. <a href="directory.html?category=Youth%20Programs">Youth directory</a></li>
+          <li><strong>Communities In Schools</strong> — Wrap-around support for students and families. <a href="resource.html?slug=communities-in-schools">View in directory</a></li>
+        </ul>
+      </section>
+
+      <section class="get-help-section" aria-labelledby="health-heading">
+        <h2 id="health-heading" class="about-heading">Health & Prescriptions</h2>
+        <ul class="get-help-list">
+          <li><strong>Care Ring</strong> — Affordable primary care for uninsured. <a href="tel:7043750170">(704) 375-0170</a>. <a href="resource.html?slug=care-ring">View in directory</a></li>
+          <li><strong>MedAssist</strong> — Free prescription assistance. <a href="tel:7045361790">(704) 536-1790</a>. <a href="directory.html?category=Health%20%26%20Wellness">Health directory</a></li>
+        </ul>
+      </section>
+
+      <section class="get-help-section" aria-labelledby="legal-heading">
+        <h2 id="legal-heading" class="about-heading">Legal Emergency</h2>
+        <ul class="get-help-list">
+          <li><strong>Legal Aid of North Carolina</strong> — Free civil legal help for low-income residents. <a href="tel:7043761600">(704) 376-1600</a>. <a href="directory.html?category=Legal%20Services">Legal directory</a></li>
+          <li><strong>Charlotte Center for Legal Advocacy</strong> — Housing, immigration, family law. <a href="directory.html?category=Legal%20Services">Legal directory</a></li>
+        </ul>
+      </section>
+
+      <p><a href="directory.html" class="btn btn-primary">Browse Full Directory</a> <a href="how-it-works.html" class="btn btn-ghost">How It Works</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

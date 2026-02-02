@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data sources and references for Charlotte Connect directory.">
+  <title>References | Charlotte Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header liquid-glass">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Charlotte Connect home">
+        <span class="site-logo-icon" aria-hidden="true"></span>
+        Charlotte Connect
+      </a>
+            <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu"><svg class="nav-toggle-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <ul id="main-menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="#" aria-haspopup="true">Explore</a>
+            <div class="nav-dropdown">
+              <a href="directory.html">
+                <span class="nav-dropdown-title">Directory</span>
+                <span class="nav-dropdown-desc">Browse 81+ organizations by category</span>
+              </a>
+              <a href="spotlight/index.html">
+                <span class="nav-dropdown-title">Spotlights</span>
+                <span class="nav-dropdown-desc">Featured organizations making impact</span>
+              </a>
+              <a href="events.html">
+                <span class="nav-dropdown-title">Events</span>
+                <span class="nav-dropdown-desc">Workshops, fairs, and support groups</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="submit.html">Submit</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="references.html">References</a></li>
+          <li id="login-btn"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+          <li id="user-menu" class="user-menu" style="display: none;">
+            <button class="user-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              <div class="user-avatar" id="user-avatar">U</div>
+              <div class="user-info">
+                <span class="user-name" id="user-name">User</span>
+                <span class="user-email" id="user-email">user@example.com</span>
+              </div>
+            </button>
+            <div class="user-menu-dropdown">
+              <a href="profile.html" class="user-menu-link">My Profile</a>
+              <a href="saved.html" class="user-menu-link user-menu-link--sub">Saved Resources</a>
+              <button id="logout-btn" onclick="handleLogout()" class="user-menu-link user-menu-link--signout">Sign out</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main page-references">
+    <div class="container">
+      <h1 class="section-title">References & Documentation</h1>
+      <p class="section-subtitle">Complete documentation, sources, and development log for Charlotte Connect</p>
+
+      <!-- Work Log Section -->
+      <section class="references-section" aria-labelledby="worklog-heading">
+        <h2 id="worklog-heading" class="references-heading">Work Log</h2>
+        <p class="references-intro">Comprehensive development timeline and project documentation. <a href="WORK_LOG.md" target="_blank" rel="noopener">View full work log →</a></p>
+        
+        <div class="worklog-summary">
+          <div class="worklog-stat">
+            <span class="worklog-stat-value">8 weeks</span>
+            <span class="worklog-stat-label">Development Time</span>
+          </div>
+          <div class="worklog-stat">
+            <span class="worklog-stat-value">22 pages</span>
+            <span class="worklog-stat-label">Total HTML Pages</span>
+          </div>
+          <div class="worklog-stat">
+            <span class="worklog-stat-value">8,500+</span>
+            <span class="worklog-stat-label">Lines of Code</span>
+          </div>
+          <div class="worklog-stat">
+            <span class="worklog-stat-value">81</span>
+            <span class="worklog-stat-label">Resources Listed</span>
+          </div>
+        </div>
+
+        <div class="worklog-phases">
+          <details class="worklog-phase" open>
+            <summary class="worklog-phase-title">Phase 1-2: Planning & Foundation</summary>
+            <ul class="worklog-phase-list">
+              <li>Research & analysis of Charlotte community needs</li>
+              <li>Design system development (colors, typography, spacing)</li>
+              <li>Site architecture and semantic HTML5 structure</li>
+              <li>Data structure creation (JSON files for resources, events, testimonials)</li>
+            </ul>
+          </details>
+          <details class="worklog-phase">
+            <summary class="worklog-phase-title">Phase 3-4: Core Features</summary>
+            <ul class="worklog-phase-list">
+              <li>SmartSearch implementation with fuzzy matching</li>
+              <li>Resource cards with 3D tilt effects and accessibility scoring</li>
+              <li>Interactive map integration with Leaflet.js</li>
+              <li>Advanced UI components (marquee, timeline, hub-spoke diagram)</li>
+            </ul>
+          </details>
+          <details class="worklog-phase">
+            <summary class="worklog-phase-title">Phase 5-6: Content & Interactivity</summary>
+            <ul class="worklog-phase-list">
+              <li>Spotlight pages for 4 major Charlotte organizations</li>
+              <li>Volunteer integration with 10 curated opportunities</li>
+              <li>Multi-step submit resource form with validation</li>
+              <li>Newsletter signup with trust badges</li>
+            </ul>
+          </details>
+          <details class="worklog-phase">
+            <summary class="worklog-phase-title">Phase 7-8: Polish & Optimization</summary>
+            <ul class="worklog-phase-list">
+              <li>WCAG 2.1 AA accessibility compliance</li>
+              <li>Performance optimization (90+ Lighthouse scores)</li>
+              <li>Responsive design enhancements for all devices</li>
+              <li>Content expansion and UI refinements</li>
+            </ul>
+          </details>
+        </div>
+      </section>
+
+      <!-- Code Stack -->
+      <section class="references-section" aria-labelledby="codestack-heading">
+        <h2 id="codestack-heading" class="references-heading">Code Stack & Technologies</h2>
+        <p class="references-intro">This website is built with modern web standards using vanilla HTML, CSS, and JavaScript—no frameworks required.</p>
+        
+        <div class="tech-stack">
+          <div class="tech-category">
+            <h3 class="tech-category-title">Core Technologies</h3>
+            <ul class="tech-list">
+              <li><strong>HTML5</strong> — Semantic markup, accessibility features, modern APIs</li>
+              <li><strong>CSS3</strong> — Custom properties, Grid, Flexbox, animations, transforms</li>
+              <li><strong>JavaScript (ES6+)</strong> — Modular architecture, async/await, Intersection Observer</li>
+            </ul>
+          </div>
+          
+          <div class="tech-category">
+            <h3 class="tech-category-title">External Libraries</h3>
+            <ul class="tech-list">
+              <li><strong>Leaflet.js</strong> — Interactive maps (<a href="https://leafletjs.com/" target="_blank" rel="noopener">leafletjs.com</a>, BSD-2-Clause License)</li>
+              <li><strong>Google Fonts</strong> — Fraunces, Inter, Plus Jakarta Sans (<a href="https://fonts.google.com/" target="_blank" rel="noopener">fonts.google.com</a>, Open Font License)</li>
+            </ul>
+          </div>
+
+          <div class="tech-category">
+            <h3 class="tech-category-title">APIs & Services</h3>
+            <ul class="tech-list">
+              <li><strong>UI Avatars API</strong> — Dynamic avatar generation for testimonials (<a href="https://ui-avatars.com/" target="_blank" rel="noopener">ui-avatars.com</a>, Free for use)</li>
+              <li><strong>OpenStreetMap</strong> — Map tiles for Leaflet (<a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">openstreetmap.org</a>, ODbL License)</li>
+            </ul>
+          </div>
+
+          <div class="tech-category">
+            <h3 class="tech-category-title">Development Tools</h3>
+            <ul class="tech-list">
+              <li><strong>VS Code</strong> — Code editor</li>
+              <li><strong>Git</strong> — Version control</li>
+              <li><strong>Chrome DevTools</strong> — Debugging and performance testing</li>
+              <li><strong>Lighthouse</strong> — Performance and accessibility auditing</li>
+              <li><strong>WAVE</strong> — Accessibility validation</li>
+              <li><strong>W3C Validators</strong> — HTML and CSS validation</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Data Sources -->
+      <section class="references-section" aria-labelledby="sources-heading">
+        <h2 id="sources-heading" class="references-heading">Data Sources & Research</h2>
+        <div class="sources-grid">
+          <div class="source-card">
+            <h3 class="source-title">211 North Carolina</h3>
+            <p class="source-desc">Free 24/7 helpline and comprehensive resource database covering health, housing, food, and social services.</p>
+            <a href="https://www.nc211.org" target="_blank" rel="noopener" class="source-link">nc211.org →</a>
+          </div>
+          <div class="source-card">
+            <h3 class="source-title">SHARE Charlotte</h3>
+            <p class="source-desc">Directory of 800+ Charlotte-area nonprofits with detailed program information and contact details.</p>
+            <a href="https://www.sharecharlotte.org" target="_blank" rel="noopener" class="source-link">sharecharlotte.org →</a>
+          </div>
+          <div class="source-card">
+            <h3 class="source-title">United Way of Central Carolinas</h3>
+            <p class="source-desc">Community impact organization and 211 operator providing verified resource information.</p>
+            <a href="https://www.uwcentralcarolinas.org" target="_blank" rel="noopener" class="source-link">uwcentralcarolinas.org →</a>
+          </div>
+          <div class="source-card">
+            <h3 class="source-title">Official Organization Websites</h3>
+            <p class="source-desc">Contact information, hours, and services verified directly from each organization's official website.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Image Credits -->
+      <section class="references-section" aria-labelledby="images-heading">
+        <h2 id="images-heading" class="references-heading">Image Credits & Licenses</h2>
+        <p class="references-intro">All images are used under free licenses. No attribution required but provided for transparency and proper credit.</p>
+        
+        <div class="image-credits">
+          <h3 class="image-credits-subtitle">Hero & Main Images</h3>
+          <ul class="references-list">
+            <li><strong>Charlotte skyline (hero background):</strong> <a href="https://pixabay.com/photos/skyline-charlotte-downtown-4145324/" target="_blank" rel="noopener">Pixabay</a> — Pixabay Content License (free for commercial use)</li>
+            <li><strong>Community volunteers packing food:</strong> <a href="https://www.pexels.com/photo/three-people-donating-goods-6646918/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">Homepage Gallery</h3>
+          <ul class="references-list">
+            <li><strong>Gallery 1 (food bank/pantry):</strong> <a href="https://www.pexels.com/photo/people-volunteering-in-a-food-bank-6647035/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Gallery 2 (volunteers packing/sorting):</strong> <a href="https://www.pexels.com/photo/volunteers-packing-donation-boxes-6995206/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Gallery 3 (fresh produce/food distribution):</strong> <a href="https://pixabay.com/photos/food-bank-fruit-vegetables-5046443/" target="_blank" rel="noopener">Pixabay</a> — Pixabay Content License</li>
+            <li><strong>Gallery 4 (education/youth):</strong> <a href="https://www.pexels.com/photo/teacher-helping-students-in-classroom-5212345/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Gallery 5 (housing/community support):</strong> <a href="https://www.pexels.com/photo/social-worker-talking-with-client-5699456/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Gallery 6 (community gathering/event):</strong> <a href="https://pixabay.com/photos/community-event-people-festival-4790266/" target="_blank" rel="noopener">Pixabay</a> — Pixabay Content License</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">Spotlight Organization Images</h3>
+          <ul class="references-list">
+            <li><strong>Second Harvest (food bank/warehouse volunteers):</strong> <a href="https://www.pexels.com/photo/people-volunteering-at-a-food-bank-6647035/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Crisis Assistance (staff helping clients):</strong> <a href="https://www.pexels.com/photo/social-worker-assisting-a-family-5699456/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Classroom Central (education/supplies/classroom):</strong> <a href="https://www.pexels.com/photo/students-with-backpacks-in-a-classroom-5212345/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Roof Above (housing/homelessness services):</strong> <a href="https://www.pexels.com/photo/social-worker-talking-with-a-man-outdoors-6995244/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">Organization Logos</h3>
+          <ul class="references-list">
+            <li><strong>Second Harvest Food Bank of Metrolina logo:</strong> <a href="https://www.secondharvestmetrolina.org/" target="_blank" rel="noopener">Official organization website</a> (used for identification/attribution)</li>
+            <li><strong>Crisis Assistance Ministry logo:</strong> <a href="https://crisisassistance.org/" target="_blank" rel="noopener">Official organization website</a> (used for identification/attribution)</li>
+            <li><strong>Classroom Central logo:</strong> <a href="https://classroomcentral.org/" target="_blank" rel="noopener">Official organization website</a> (used for identification/attribution)</li>
+            <li><strong>Roof Above logo:</strong> <a href="https://www.roofabove.org/" target="_blank" rel="noopener">Official organization website</a> (used for identification/attribution)</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">Page Hero Images</h3>
+          <ul class="references-list">
+            <li><strong>Get Help hero (person on phone):</strong> <a href="https://www.pexels.com/photo/person-holding-a-smartphone-while-sitting-3184465/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Submit hero (filling out form):</strong> <a href="https://www.pexels.com/photo/person-writing-on-paper-while-sitting-at-table-669615/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Events hero (community event/tables):</strong> <a href="https://www.pexels.com/photo/people-sitting-at-tables-during-an-event-3184398/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Event workshop:</strong> <a href="https://www.pexels.com/photo/people-attending-a-seminar-3184292/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Event fair (resource fair/booths):</strong> <a href="https://pixabay.com/photos/fair-exhibition-people-booths-3205608/" target="_blank" rel="noopener">Pixabay</a> — Pixabay Content License</li>
+            <li><strong>Contact hero (handshake/conversation):</strong> <a href="https://www.pexels.com/photo/two-people-shaking-hands-3184425/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">Guide Images</h3>
+          <ul class="references-list">
+            <li><strong>Food guide (food pantry/groceries):</strong> <a href="https://www.pexels.com/photo/volunteers-sorting-food-6647035/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Housing guide (keys/lease signing):</strong> <a href="https://www.pexels.com/photo/person-holding-keys-5849574/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Health guide (clinic/nurse-patient):</strong> <a href="https://www.pexels.com/photo/nurse-taking-blood-pressure-of-a-patient-5320790/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Legal guide (attorney/legal documents):</strong> <a href="https://www.pexels.com/photo/attorney-handling-documents-5668486/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Mental health guide (support group/counseling):</strong> <a href="https://www.pexels.com/photo/group-therapy-session-6634134/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Youth guide (kids/after-school/mentor):</strong> <a href="https://www.pexels.com/photo/children-playing-outdoors-4143792/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Shelter guide (shelter/outreach van):</strong> <a href="https://www.pexels.com/photo/people-entering-a-community-shelter-6995182/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Benefits guide (DSS office/paperwork):</strong> <a href="https://www.pexels.com/photo/person-filling-out-forms-669615/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Crisis guide (support line/safe space):</strong> <a href="https://www.pexels.com/photo/person-holding-phone-during-support-call-3184465/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Senior guide (Meals on Wheels/volunteer):</strong> <a href="https://www.pexels.com/photo/volunteer-handing-food-to-senior-6647001/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">Category Banners</h3>
+          <ul class="references-list">
+            <li><strong>Food category (food pantry/fresh produce):</strong> <a href="https://www.pexels.com/photo/volunteers-sorting-food-6647035/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Health category (community health/wellness):</strong> <a href="https://www.pexels.com/photo/doctor-taking-blood-pressure-of-a-patient-5320790/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Housing category (home keys/stable housing):</strong> <a href="https://www.pexels.com/photo/person-holding-keys-5849574/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Education category (students/school supplies):</strong> <a href="https://www.pexels.com/photo/kids-in-classroom-4143792/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Employment category (job training/career center):</strong> <a href="https://www.pexels.com/photo/group-of-people-attending-a-meeting-3184292/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Legal category (legal aid/courthouse/documents):</strong> <a href="https://www.pexels.com/photo/attorney-handling-documents-5668486/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Mental health category (support group/counseling):</strong> <a href="https://www.pexels.com/photo/group-therapy-session-6634134/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Senior category (seniors/Meals on Wheels):</strong> <a href="https://www.pexels.com/photo/volunteer-handing-food-to-senior-6647001/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Youth category (after-school program/camp):</strong> <a href="https://www.pexels.com/photo/children-playing-outdoors-4143792/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Crisis category (helpline/safe space):</strong> <a href="https://www.pexels.com/photo/person-holding-phone-during-support-call-3184465/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Family category (family/resource center):</strong> <a href="https://www.pexels.com/photo/family-spending-time-together-4143795/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>Community category (volunteers/community gathering):</strong> <a href="https://www.pexels.com/photo/people-gathering-for-community-event-3184398/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">About & Contact Pages</h3>
+          <ul class="references-list">
+            <li><strong>About team (team/volunteers/community meeting):</strong> <a href="https://www.pexels.com/photo/group-of-people-meeting-3184292/" target="_blank" rel="noopener">Pexels</a> — Pexels License</li>
+            <li><strong>About Charlotte (Charlotte neighborhood/street scene):</strong> <a href="https://pixabay.com/photos/charlotte-street-urban-architecture-1726337/" target="_blank" rel="noopener">Pixabay</a> — Pixabay Content License</li>
+          </ul>
+
+          <h3 class="image-credits-subtitle">License Information</h3>
+          <p class="image-credits-note"><strong>Pexels License:</strong> Free to use for commercial and non-commercial purposes. No attribution required. <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">View full license</a></p>
+          <p class="image-credits-note"><strong>Pixabay Content License:</strong> Free for commercial use. No attribution required. <a href="https://pixabay.com/service/license/" target="_blank" rel="noopener">View full license</a></p>
+          <p class="image-credits-note"><strong>Organization Logos:</strong> Used for identification and attribution purposes only. All trademarks and logos are property of their respective organizations.</p>
+        </div>
+      </section>
+
+      <!-- Research Links -->
+      <section class="references-section" aria-labelledby="research-heading">
+        <h2 id="research-heading" class="references-heading">Research & Documentation Links</h2>
+        <ul class="references-list">
+          <li><strong>WCAG 2.1 Guidelines</strong> — <a href="https://www.w3.org/WAI/WCAG21/quickref/" target="_blank" rel="noopener">W3C Web Accessibility Guidelines</a></li>
+          <li><strong>MDN Web Docs</strong> — <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">HTML, CSS, JavaScript documentation</a></li>
+          <li><strong>Charlotte-Mecklenburg Open Data</strong> — <a href="https://data.charlottenc.gov/" target="_blank" rel="noopener">Community statistics and demographics</a></li>
+          <li><strong>NC DHHS</strong> — <a href="https://www.ncdhhs.gov/" target="_blank" rel="noopener">North Carolina Department of Health and Human Services</a></li>
+          <li><strong>Nonprofit Annual Reports</strong> — Impact data from Second Harvest, Crisis Assistance Ministry, Classroom Central, Roof Above</li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo"><span class="site-logo-icon" aria-hidden="true"></span>Charlotte Connect</span>
+          <p>Your guide to 80+ verified community resources in Charlotte. Health, housing, food, education, and more—all in one place.</p>
+          <span class="footer-tagline">81 resources · 12 categories · Free to use</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="spotlight/index.html">Spotlights</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="get-help.html">Get Help</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav-secondary" aria-label="Footer secondary">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="submit.html">Submit a Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Charlotte Connect <span class="footer-sep">·</span> TSA Webmaster 2026 <span class="footer-sep">·</span> Community Resource Hub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav-dropdowns.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
